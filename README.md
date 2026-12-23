@@ -77,6 +77,6 @@ This runs the linter and all tests, without calling a model.
 - [Public hosting](docs/deployment.md)
 - [Data provenance](data/README.md)
 
-This is an independent portfolio project built with AI assistance, not a production service.
+This is an independent portfolio project, not a production service.
 
 Released under the [MIT License](LICENSE).
