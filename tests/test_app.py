@@ -1,7 +1,9 @@
 import json
+import os
 import time
 
 import pytest
+import streamlit as st
 from streamlit.testing.v1 import AppTest
 
 from src import config
@@ -14,7 +16,7 @@ from tests.helpers import run_fake, yes_no_dataset
 def app(tmp_path, monkeypatch):
     monkeypatch.setenv("LAB_DB_PATH", str(tmp_path / "app.sqlite3"))
     monkeypatch.setenv("LAB_OLLAMA_URL", "http://127.0.0.1:9")  # nothing listens here
-    monkeypatch.delenv("LAB_PUBLIC_DEMO", raising=False)
+    monkeypatch.setenv("LAB_PUBLIC_DEMO", "0")
     monkeypatch.setattr(config, "SAVED_RUNS_DIR", tmp_path / "saved")
     pages.adapters.clear()
     return AppTest.from_file(str(config.ROOT / "app.py"), default_timeout=30).run()
@@ -107,3 +109,17 @@ def test_public_demo_has_no_live_mode_and_isolates_sessions(tmp_path, monkeypatc
 
 def test_custom_editor_starter_rows_are_valid():
     assert all(json.loads(row["evaluator_config"]) for row in pages.STARTER)
+
+
+@pytest.mark.parametrize("address,mode", [(None, "1"), ("0.0.0.0", "1"), ("localhost", "0")])
+def test_public_mode_is_the_default_unless_bound_to_this_computer(tmp_path, monkeypatch, address, mode):
+    monkeypatch.setenv("LAB_PUBLIC_DEMO", "x")  # registers the original value for clean-up
+    monkeypatch.delenv("LAB_PUBLIC_DEMO")
+    monkeypatch.setenv("LAB_DB_PATH", str(tmp_path / "a.sqlite3"))
+    original = st.get_option
+    monkeypatch.setattr(st, "get_option", lambda key: address if key == "server.address" else original(key))
+    pages.adapters.clear()
+    app = ok(AppTest.from_file(str(config.ROOT / "app.py"), default_timeout=30).run())
+    assert os.environ["LAB_PUBLIC_DEMO"] == mode
+    assert ("Public demo" in texts(app)) == (mode == "1")
+    pages.adapters.clear()

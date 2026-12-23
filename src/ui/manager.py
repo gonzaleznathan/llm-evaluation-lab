@@ -35,6 +35,7 @@ class RunManager:
         with self._lock:
             if self.current(database):
                 raise ValueError("Another experiment is still running")
+            self._jobs = {k: j for k, j in self._jobs.items() if j.active}  # forget finished visitors' runs
             job = Job(runner.start(cfg, dataset))
 
             def work() -> None:

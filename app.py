@@ -1,9 +1,16 @@
 """Streamlit entry point: streamlit run app.py"""
 
+import os
+
 import streamlit as st
 
 from src import config
 from src.ui.pages import PAGES, active_job, storage
+
+# Safe by default: private features need the server to be reachable only from this computer.
+if "LAB_PUBLIC_DEMO" not in os.environ:
+    private = st.get_option("server.address") in ("localhost", "127.0.0.1", "::1")
+    os.environ["LAB_PUBLIC_DEMO"] = "0" if private else "1"
 
 st.set_page_config(page_title="LLM Evaluation Lab", page_icon="🔬", layout="wide")
 db = storage()

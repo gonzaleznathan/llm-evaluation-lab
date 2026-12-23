@@ -296,7 +296,11 @@ def dataset_builder(db: Storage) -> None:
         st.caption(
             "Synthetic fixture shipped with the project."
             if data.source == "fixture"
-            else "Added by you and stored only on this computer."
+            else (
+                "Added by you for this session only."
+                if config.public_demo()
+                else "Added by you and stored only on this computer."
+            )
         )
         columns = st.columns(1 + len(datasets.category_counts(data.cases)))
         columns[0].metric("Cases", len(data.cases))
@@ -495,7 +499,7 @@ def run_experiment(db: Storage) -> None:
     modes = ["Offline demo"] if config.public_demo() else ["Offline demo", "Live AI"]
     mode = st.segmented_control("Mode", modes, default="Offline demo", required=True)
     if config.public_demo():
-        st.caption("Live AI is turned off in the public demo.")
+        st.caption("Live AI is turned off in the public demo. To use it, run the app on your own computer; see the README.")
     if mode == "Live AI":
         choices = live_models()
     else:

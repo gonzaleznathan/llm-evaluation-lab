@@ -27,7 +27,7 @@
 
 | Command | Result |
 |---|---|
-| `scripts/check.sh` | Lint clean, 114 tests passed |
+| `scripts/check.sh` | Lint clean, 117 tests passed |
 | Same, after a clean install from `requirements.txt`, before the benchmark was added | 112 tests passed, dataset file identical |
 | `python scripts/evaluate.py` | 144 of 144 results; see [sample output](sample_output/report.md) |
 | `python scripts/evaluate.py --live --limit 6` with `LAB_OLLAMA_MODELS=llama3:latest` | 6 of 6 replies, 4 correct |

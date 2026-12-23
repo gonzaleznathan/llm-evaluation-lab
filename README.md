@@ -31,8 +31,10 @@ Needs Python 3.12 or newer.
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-streamlit run app.py
+streamlit run app.py --server.address localhost
 ```
+
+The `localhost` part keeps the app private to your computer and turns on live models. Without it, the app starts in public demo mode.
 
 The curated dataset is included. `python scripts/generate_fixtures.py` rebuilds the identical file.
 
