@@ -1,6 +1,6 @@
-# Optional public demo: Streamlit Community Cloud
+# Public demo: Streamlit Community Cloud
 
-**Not deployed or tested.** Publishing needs the owner's approval. Hosting steps can change, so check the
+**Live at https://nathan-llm-evaluation-lab.streamlit.app** since 23 December 2026, on Python 3.12. Hosting steps can change, so check the
 [official guide](https://docs.streamlit.io/deploy/streamlit-community-cloud).
 
 1. Make sure the repository is on GitHub.

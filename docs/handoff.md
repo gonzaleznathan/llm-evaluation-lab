@@ -20,7 +20,7 @@
 
 | Item | Status | Next step |
 |---|---|---|
-| Public hosting | Unverified: not deployed | Follow [deployment.md](deployment.md) |
+| Public hosting | Live at https://nathan-llm-evaluation-lab.streamlit.app; opens signed out, and the overview, demo run, compare, failure and export screens were checked in a browser on 23 December 2026 | See [deployment.md](deployment.md) |
 | Clicking downloads and uploading a file in a real browser | Unverified by hand; file contents and parsing are covered by tests | Try each once |
 
 ## Commands and results
