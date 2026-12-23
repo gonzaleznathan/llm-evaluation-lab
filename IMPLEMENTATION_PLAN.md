@@ -19,7 +19,7 @@ The folder held only the specification, and was not a Git repository.
 | Computer | Apple M1 Pro, 8 CPU / 14 GPU cores, 16 GB memory, macOS 26.6.2 | Enough for models up to about 8B parameters |
 | Disk | 112 GB free | Enough |
 | Python | 3.9.12 (Anaconda, Intel build) | Use the 3.12 already on this Mac in an isolated `.venv` |
-| Git | Installed, blocked by an unaccepted Xcode license; no name/email set | Use Apple's Command Line Tools copy; placeholder identity for this repository only |
+| Git | Installed, blocked by an unaccepted Xcode license; no name/email set | Use Apple's Command Line Tools copy; identity set for this repository only |
 | Ollama | App 0.33.3 installed and running; its terminal shortcut points to an old location | Works as is; the app uses its local web address, not the shortcut |
 | Models | `llama3` (8B), `llama2` (7B), both from 2024 | Leave alone; download the pair below |
 
@@ -99,4 +99,4 @@ Out of scope: AI-as-judge, paid providers, user accounts, hosting, publishing.
 
 ## 8. Still open
 
-1. The Git email to use before publishing.
+1. Which license to use before publishing.

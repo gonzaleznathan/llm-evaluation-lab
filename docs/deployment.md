@@ -3,7 +3,7 @@
 **Not deployed or tested.** Publishing needs the owner's approval. Hosting steps can change, so check the
 [official guide](https://docs.streamlit.io/deploy/streamlit-community-cloud).
 
-1. Replace the placeholder commit email if you want commits linked to your profile, then push the repository to GitHub.
+1. Push the repository to GitHub.
 2. Create an app from the repository with `app.py` as the entry point and Python 3.12.
 3. Add `LAB_PUBLIC_DEMO = "1"` to the app's secrets. Community Cloud should expose it as an environment variable.
 4. Open the app and confirm the sidebar says "Public demo: offline mode only". If it does not, take the app down until it does.

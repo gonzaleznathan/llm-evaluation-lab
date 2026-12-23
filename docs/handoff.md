@@ -50,11 +50,10 @@ Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested o
 ## Known limitations
 
 - Requests run one at a time by design.
-- Commits use a placeholder email. Change it before publishing if you want them linked to a GitHub profile.
 - See [case_study.md](case_study.md) for the limits of the method.
 
 ## Recommended next steps
 
 1. Add more and harder cases to settle the borderline result.
 2. Reproduce one result yourself and rehearse [demo_script.md](demo_script.md).
-3. Choose a license, set the commit email, then publish.
+3. Choose a license, then publish.
