@@ -20,7 +20,6 @@
 
 | Item | Status | Next step |
 |---|---|---|
-| GitHub Actions workflow | Unverified: never run on GitHub | Push the repository |
 | Public hosting | Unverified: not deployed | Follow [deployment.md](deployment.md) |
 | Clicking downloads and uploading a file in a real browser | Unverified by hand; file contents and parsing are covered by tests | Try each once |
 
@@ -34,7 +33,7 @@
 | `python scripts/evaluate.py --live --limit 6` with `LAB_OLLAMA_MODELS=llama3:latest` | 6 of 6 replies, 4 correct |
 | `python scripts/evaluate.py --live`, run twice | 144 of 144 replies each time, identical text |
 
-Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested on Windows or Linux.
+Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). The automated tests also pass on Linux through GitHub Actions. Not tested on Windows.
 
 ## Features
 
@@ -56,4 +55,4 @@ Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested o
 
 1. Add more and harder cases to settle the borderline result.
 2. Reproduce one result yourself and rehearse [demo_script.md](demo_script.md).
-3. Publish, then confirm the GitHub checks pass.
+3. Make the repository public when ready.
