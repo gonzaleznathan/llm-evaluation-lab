@@ -38,7 +38,7 @@ Models run one after the other, not together, to limit memory use. The run manif
 
 **Layout.** `app.py` (Streamlit screens only), with logic in `src/`: `config.py`, `schemas.py`, `storage.py`, `core/` (`datasets`, `evaluators`, `runners`, `metrics`, `reports`) and `providers/` (`base`, `offline`, `ollama`).
 
-**Dependencies.** Streamlit, Pydantic, pandas, NumPy, SciPy, Plotly, jsonschema, httpx, pytest and ruff. Exact versions pinned in `requirements.txt` after a clean install succeeds on Python 3.12.
+**Dependencies.** Streamlit, Pydantic, pandas, NumPy, Plotly, jsonschema, httpx, pytest and ruff. Exact versions pinned in `requirements.txt` after a clean install succeeds on Python 3.12.
 
 **Dataset.** 72 synthetic cases, 24 in each of three categories: numeric QA, classification, JSON extraction. Answers are computed from source records or fixed rules, never by an AI model. Edge cases cover mixed capitals, extra whitespace, ambiguous wording settled by a stated rule, and malformed JSON in the input. The dataset hash is stored with every run.
 

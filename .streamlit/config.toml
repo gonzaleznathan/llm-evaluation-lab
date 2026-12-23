@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#2370cd"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6f8"
+textColor = "#191919"
+
+[server]
+address = "localhost"
+maxUploadSize = 1
+fileWatcherType = "none"  # a partial reload could mix old and new code; restart after edits
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

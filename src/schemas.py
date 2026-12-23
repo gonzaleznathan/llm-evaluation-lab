@@ -124,10 +124,10 @@ class Case(Strict):
     @model_validator(mode="after")
     def expected_matches_evaluator(self) -> Case:
         parsed = CONFIG_TYPES[self.evaluator_type].model_validate(self.evaluator_config)
-        if self.evaluator_type is EvaluatorType.EXACT:
+        if self.evaluator_type == EvaluatorType.EXACT:
             if not isinstance(self.expected, str) or not self.expected.strip():
                 raise ValueError("expected must be non-empty text for exact_match")
-        elif self.evaluator_type is EvaluatorType.NUMERIC:
+        elif self.evaluator_type == EvaluatorType.NUMERIC:
             number = isinstance(self.expected, int | float) and not isinstance(self.expected, bool)
             if not number or not math.isfinite(self.expected):
                 raise ValueError("expected must be a finite number for numeric_tolerance")
@@ -167,7 +167,7 @@ class Budget(Strict):
 class RunConfig(Strict):
     """Everything that defines an experiment. Saved before the first request and never changed."""
 
-    model_ids: list[str] = Field(min_length=1, max_length=6)
+    model_ids: list[str] = Field(min_length=1, max_length=config.MAX_MODELS)
     dataset_name: str
     dataset_hash: str
     case_ids: list[str] = Field(min_length=1, max_length=config.MAX_CASES)
@@ -185,6 +185,8 @@ class RunConfig(Strict):
     def consistent(self) -> RunConfig:
         if len(set(self.model_ids)) != len(self.model_ids):
             raise ValueError("each model can be selected only once")
+        if len({m.startswith("offline/") for m in self.model_ids}) > 1:
+            raise ValueError("simulated baselines and real models cannot be mixed in one run")
         if len(set(self.case_ids)) != len(self.case_ids):
             raise ValueError("case IDs must be unique")
         unpriced = [m for m in self.model_ids if m not in self.prices]

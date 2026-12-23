@@ -5,10 +5,10 @@ from __future__ import annotations
 from collections import defaultdict
 from dataclasses import asdict, dataclass
 from itertools import combinations
+from math import comb
 from typing import Any
 
 import numpy as np
-from scipy.stats import binomtest
 
 from src.schemas import Case, EvaluatorType, Outcome, Run, Status
 
@@ -65,8 +65,8 @@ def summarize(run: Run, cases: list[Case], outcomes: list[Outcome]) -> list[Mode
         rows = [o for o in outcomes if o.model_id == model_id]
         scored = [o for o in rows if o.passed is not None]
         means = case_means(rows)
-        counts = {s.value: sum(o.status is s for o in rows) for s in Status}
-        json_rows = [o for o in scored if by_id[o.case_id].evaluator_type is EvaluatorType.JSON]
+        counts = {s.value: sum(o.status == s for o in rows) for s in Status}
+        json_rows = [o for o in scored if by_id[o.case_id].evaluator_type == EvaluatorType.JSON]
         latencies = [o.latency_ms for o in rows if o.latency_ms is not None]
         costs = [o.cost_usd for o in rows if o.cost_usd is not None]
         per_category = {k: [v for c, v in means.items() if by_id[c].category.value == k] for k in categories}
@@ -116,6 +116,12 @@ def bootstrap_ci(differences: np.ndarray, replicates: int = BOOTSTRAP_REPLICATES
     return float(low), float(high)
 
 
+def mcnemar_exact(only_a: int, only_b: int) -> float:
+    """Two-sided exact test: under no difference, each discordant case is a fair coin flip."""
+    n, smaller = only_a + only_b, min(only_a, only_b)
+    return min(1.0, 2 * sum(comb(n, k) for k in range(smaller + 1)) / 2**n)
+
+
 def compare(run: Run, outcomes: list[Outcome], model_a: str, model_b: str) -> PairedComparison:
     a = case_means([o for o in outcomes if o.model_id == model_a])
     b = case_means([o for o in outcomes if o.model_id == model_b])
@@ -131,8 +137,7 @@ def compare(run: Run, outcomes: list[Outcome], model_a: str, model_b: str) -> Pa
         mcnemar_note = "Not applicable: McNemar's test needs exactly one result per case"
     else:
         only_a, only_b = int((differences < 0).sum()), int((differences > 0).sum())
-        discordant = only_a + only_b
-        p_value = float(binomtest(only_a, discordant, 0.5).pvalue) if discordant else 1.0
+        p_value = mcnemar_exact(only_a, only_b)
         mcnemar_note = None
     return PairedComparison(model_a, model_b, len(shared), excluded, float(differences.mean()), low, high,
                             only_a, only_b, p_value, None, mcnemar_note)

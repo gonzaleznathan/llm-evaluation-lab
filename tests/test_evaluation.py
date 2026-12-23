@@ -3,6 +3,7 @@ import io
 import json
 import threading
 from collections import Counter
+from enum import StrEnum
 
 import numpy as np
 import pytest
@@ -123,6 +124,11 @@ def test_mcnemar_and_direction_against_hand_calculation(tmp_path):
     assert back.difference == -0.5
 
 
+@pytest.mark.parametrize("a,b,p", [(0, 0, 1.0), (3, 3, 1.0), (1, 9, 0.021484375), (9, 1, 0.021484375), (0, 5, 0.0625)])
+def test_mcnemar_known_values(a, b, p):
+    assert metrics.mcnemar_exact(a, b) == pytest.approx(p)
+
+
 def test_bootstrap_is_deterministic():
     d = np.random.default_rng(0).normal(size=50)
     assert metrics.bootstrap_ci(d) == metrics.bootstrap_ci(d) != metrics.bootstrap_ci(d, seed=9)
@@ -167,3 +173,12 @@ def test_tampered_bundle_is_rejected(tmp_path):
     body["outcomes"].append(body["outcomes"][0])
     with pytest.raises(ValueError, match="outcomes"):
         reports.load_bundle(json.dumps(body))
+
+
+def test_summary_survives_a_module_reload(tmp_path):
+    """Streamlit can reload modules mid-session, leaving two copies of each enum. Counts must not change."""
+    run, data, outcomes, _ = run_fake(tmp_path, lambda *_: "yes")
+    before = metrics.summarize(run, data.cases, outcomes)
+    twin = StrEnum("Status", {s.name: s.value for s in Status})
+    stale = [o.model_copy(update={"status": twin(o.status.value)}) for o in outcomes]
+    assert metrics.summarize(run, data.cases, stale) == before and before[0].correct == 12

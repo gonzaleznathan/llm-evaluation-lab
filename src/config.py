@@ -13,6 +13,7 @@ MAX_UPLOAD_BYTES = 1_000_000
 MAX_CASES = 500
 MAX_INPUT_BYTES = 6_000
 MAX_TRIALS = 3
+MAX_MODELS = 3  # also the most series the chart colors can separate safely
 MAX_OUTPUT_TOKENS = 1_024
 MAX_REQUESTS = 5_000
 MAX_TOKENS = 5_000_000

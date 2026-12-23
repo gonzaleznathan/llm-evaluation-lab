@@ -35,7 +35,6 @@ referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
 ruff==0.17.8
-scipy==1.18.1
 starlette==1.11.2
 streamlit==1.69.0
 typing-inspection==0.4.5

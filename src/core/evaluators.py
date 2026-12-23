@@ -27,7 +27,7 @@ class Evaluation:
 
     @property
     def passed(self) -> bool:
-        return self.status is Status.CORRECT
+        return self.status == Status.CORRECT
 
 
 def normalize(text: str, cfg: ExactConfig) -> str:
