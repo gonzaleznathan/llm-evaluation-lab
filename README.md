@@ -74,3 +74,5 @@ This runs the linter and all tests, without calling a model.
 - [Data provenance](data/README.md) and [design decisions](DECISIONS.md)
 
 This is an independent portfolio project built with AI assistance, not a production service.
+
+Released under the [MIT License](LICENSE).

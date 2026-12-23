@@ -56,4 +56,4 @@ Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested o
 
 1. Add more and harder cases to settle the borderline result.
 2. Reproduce one result yourself and rehearse [demo_script.md](demo_script.md).
-3. Choose a license, then publish.
+3. Publish, then confirm the GitHub checks pass.

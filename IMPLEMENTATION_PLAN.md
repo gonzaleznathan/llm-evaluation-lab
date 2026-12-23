@@ -96,7 +96,3 @@ Also checked: every screen through Streamlit AppTest and by hand in a browser, u
 - Even with a fixed seed, live model replies may vary between Ollama versions. Only offline scoring is guaranteed repeatable.
 
 Out of scope: AI-as-judge, paid providers, user accounts, hosting, publishing.
-
-## 8. Still open
-
-1. Which license to use before publishing.
