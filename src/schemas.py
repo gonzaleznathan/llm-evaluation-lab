@@ -149,3 +149,89 @@ class Dataset(BaseModel):
     source: Literal["fixture", "user"]
     cases: list[Case]
     dataset_hash: str
+
+
+class Price(Strict):
+    input_per_million: float = Field(ge=0)
+    output_per_million: float = Field(ge=0)
+    source: str = Field(min_length=1, max_length=300)
+    as_of: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+
+
+class Budget(Strict):
+    max_requests: int = Field(ge=1, le=config.MAX_REQUESTS)
+    max_tokens: int = Field(ge=1, le=config.MAX_TOKENS)
+    max_cost_usd: float | None = Field(default=None, ge=0)
+
+
+class RunConfig(Strict):
+    """Everything that defines an experiment. Saved before the first request and never changed."""
+
+    model_ids: list[str] = Field(min_length=1, max_length=6)
+    dataset_name: str
+    dataset_hash: str
+    case_ids: list[str] = Field(min_length=1, max_length=config.MAX_CASES)
+    trials: int = Field(default=1, ge=1, le=config.MAX_TRIALS)
+    temperature: float = Field(default=0.0, ge=0, le=2)
+    seed: int = Field(default=42, ge=0, le=2**31 - 1)
+    max_output_tokens: int = Field(default=256, ge=1, le=config.MAX_OUTPUT_TOKENS)
+    timeout_s: float = Field(default=60, gt=0, le=600)
+    max_retries: int = Field(default=1, ge=0, le=2)
+    budget: Budget
+    prices: dict[str, Price] = Field(default_factory=dict)
+    evaluator_version: str
+
+    @model_validator(mode="after")
+    def consistent(self) -> RunConfig:
+        if len(set(self.model_ids)) != len(self.model_ids):
+            raise ValueError("each model can be selected only once")
+        if len(set(self.case_ids)) != len(self.case_ids):
+            raise ValueError("case IDs must be unique")
+        unpriced = [m for m in self.model_ids if m not in self.prices]
+        if self.budget.max_cost_usd is not None and unpriced:
+            raise ValueError(f"a cost limit cannot be enforced without prices for: {', '.join(unpriced)}")
+        return self
+
+    @property
+    def rows_requested(self) -> int:
+        return len(self.model_ids) * len(self.case_ids) * self.trials
+
+
+class Run(BaseModel):
+    run_id: str
+    config: RunConfig
+    status: RunStatus
+    started_at: str
+    completed_at: str | None = None
+    environment: dict[str, Any] = Field(default_factory=dict)
+    model_details: dict[str, dict[str, Any]] = Field(default_factory=dict)
+    note: str | None = None
+    recorded: bool = False  # imported from a saved file rather than executed in this database
+    owner_pid: int | None = Field(default=None, exclude=True)
+
+    @property
+    def simulated(self) -> bool:
+        return all(m.startswith("offline/") for m in self.config.model_ids)
+
+
+class Outcome(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    run_id: str
+    case_id: str
+    model_id: str
+    trial_index: int = Field(ge=0)
+    status: Status
+    response: str | None = None
+    parsed_value: Any = None
+    passed: bool | None = None
+    schema_valid: bool | None = None
+    evaluator_reason: str | None = None
+    latency_ms: float | None = None
+    input_tokens: int | None = None
+    output_tokens: int | None = None
+    cost_usd: float | None = None
+    provider_error: str | None = None
+    finish_reason: str | None = None
+    attempts: int = 1
+    simulated: bool = False
