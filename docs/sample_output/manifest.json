@@ -1,0 +1,248 @@
+{
+  "run_id": "run-20261223-165557-e4db91",
+  "config": {
+    "model_ids": [
+      "offline/rules-full",
+      "offline/rules-naive"
+    ],
+    "dataset_name": "Curated synthetic suite",
+    "dataset_hash": "818e776125b27a0b206edf2c0fe161c34ad4763efc9b50b8fdbfd05d75460bea",
+    "case_ids": [
+      "num-001",
+      "num-002",
+      "num-003",
+      "num-004",
+      "num-005",
+      "num-006",
+      "num-007",
+      "num-008",
+      "num-009",
+      "num-010",
+      "num-011",
+      "num-012",
+      "num-013",
+      "num-014",
+      "num-015",
+      "num-016",
+      "num-017",
+      "num-018",
+      "num-019",
+      "num-020",
+      "num-021",
+      "num-022",
+      "num-023",
+      "num-024",
+      "cls-001",
+      "cls-002",
+      "cls-003",
+      "cls-004",
+      "cls-005",
+      "cls-006",
+      "cls-007",
+      "cls-008",
+      "cls-009",
+      "cls-010",
+      "cls-011",
+      "cls-012",
+      "cls-013",
+      "cls-014",
+      "cls-015",
+      "cls-016",
+      "cls-017",
+      "cls-018",
+      "cls-019",
+      "cls-020",
+      "cls-021",
+      "cls-022",
+      "cls-023",
+      "cls-024",
+      "json-001",
+      "json-002",
+      "json-003",
+      "json-004",
+      "json-005",
+      "json-006",
+      "json-007",
+      "json-008",
+      "json-009",
+      "json-010",
+      "json-011",
+      "json-012",
+      "json-013",
+      "json-014",
+      "json-015",
+      "json-016",
+      "json-017",
+      "json-018",
+      "json-019",
+      "json-020",
+      "json-021",
+      "json-022",
+      "json-023",
+      "json-024"
+    ],
+    "trials": 1,
+    "temperature": 0.0,
+    "seed": 42,
+    "max_output_tokens": 256,
+    "timeout_s": 60.0,
+    "max_retries": 1,
+    "budget": {
+      "max_requests": 500,
+      "max_tokens": 500000,
+      "max_cost_usd": null
+    },
+    "prices": {
+      "offline/rules-full": {
+        "input_per_million": 1.0,
+        "output_per_million": 4.0,
+        "source": "Simulated price for the offline demo, not a real product",
+        "as_of": "2026-12-23"
+      },
+      "offline/rules-naive": {
+        "input_per_million": 0.1,
+        "output_per_million": 0.4,
+        "source": "Simulated price for the offline demo, not a real product",
+        "as_of": "2026-12-23"
+      }
+    },
+    "evaluator_version": "1.0.0"
+  },
+  "status": "completed",
+  "started_at": "2026-12-23T16:55:57+00:00",
+  "completed_at": "2026-12-23T16:55:58+00:00",
+  "environment": {
+    "system": "Darwin 25.6.0",
+    "python": "3.12.15",
+    "chip": "Apple M1 Pro",
+    "memory_bytes": "17179869184"
+  },
+  "model_details": {
+    "offline/rules-full": {
+      "provider": "offline",
+      "kind": "simulated rule-based baseline",
+      "description": "Follows most of the written rules, but misses corrections and cannot repair malformed JSON"
+    },
+    "offline/rules-naive": {
+      "provider": "offline",
+      "kind": "simulated rule-based baseline",
+      "description": "Uses shortcuts: ignores rule priority, filters and types; has a few simulated timeouts"
+    }
+  },
+  "note": null,
+  "mode": "simulated offline demo",
+  "rows_requested": 144,
+  "rows_completed": 144,
+  "status_counts": {
+    "offline/rules-full": {
+      "correct": 64,
+      "invalid": 4,
+      "wrong": 4
+    },
+    "offline/rules-naive": {
+      "correct": 33,
+      "invalid": 6,
+      "timeout": 4,
+      "wrong": 29
+    }
+  },
+  "category_counts": {
+    "classification": 24,
+    "json_extraction": 24,
+    "numeric_qa": 24
+  },
+  "analysis": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 12345
+  },
+  "summary": [
+    {
+      "model_id": "offline/rules-full",
+      "requested": 72,
+      "attempted": 72,
+      "scored": 72,
+      "correct": 64,
+      "status_counts": {
+        "correct": 64,
+        "wrong": 4,
+        "invalid": 4,
+        "timeout": 0,
+        "provider_error": 0,
+        "evaluator_error": 0
+      },
+      "covered_accuracy": 0.8888888888888888,
+      "all_attempt_success": 0.8888888888888888,
+      "coverage": 1.0,
+      "json_replies": 24,
+      "json_valid": 20,
+      "latency_p50_ms": 274.8,
+      "latency_p95_ms": 366.68,
+      "cost_usd": 0.008743,
+      "known_cost_usd": 0.008743,
+      "unknown_cost_count": 0,
+      "category_accuracy": {
+        "classification": 1.0,
+        "json_extraction": 0.6666666666666666,
+        "numeric_qa": 1.0
+      },
+      "category_scored": {
+        "classification": 24,
+        "json_extraction": 24,
+        "numeric_qa": 24
+      },
+      "simulated": true
+    },
+    {
+      "model_id": "offline/rules-naive",
+      "requested": 72,
+      "attempted": 72,
+      "scored": 68,
+      "correct": 33,
+      "status_counts": {
+        "correct": 33,
+        "wrong": 29,
+        "invalid": 6,
+        "timeout": 4,
+        "provider_error": 0,
+        "evaluator_error": 0
+      },
+      "covered_accuracy": 0.4852941176470588,
+      "all_attempt_success": 0.4583333333333333,
+      "coverage": 0.9444444444444444,
+      "json_replies": 23,
+      "json_valid": 17,
+      "latency_p50_ms": 61.1,
+      "latency_p95_ms": 86.42,
+      "cost_usd": null,
+      "known_cost_usd": 0.0008274,
+      "unknown_cost_count": 4,
+      "category_accuracy": {
+        "classification": 0.5909090909090909,
+        "json_extraction": 0.4782608695652174,
+        "numeric_qa": 0.391304347826087
+      },
+      "category_scored": {
+        "classification": 22,
+        "json_extraction": 23,
+        "numeric_qa": 23
+      },
+      "simulated": true
+    }
+  ],
+  "comparisons": [
+    {
+      "model_a": "offline/rules-full",
+      "model_b": "offline/rules-naive",
+      "pairs": 68,
+      "excluded": 4,
+      "difference": -0.4117647058823529,
+      "ci_low": -0.5294117647058824,
+      "ci_high": -0.29411764705882354,
+      "only_a_correct": 28,
+      "only_b_correct": 0,
+      "mcnemar_p": 7.450580596923828e-09,
+      "note": null,
+      "mcnemar_note": null
+    }
+  ]
+}

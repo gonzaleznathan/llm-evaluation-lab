@@ -150,7 +150,7 @@ def all_comparisons(run: Run, outcomes: list[Outcome]) -> list[PairedComparison]
 def headline(run: Run, outcomes: list[Outcome]) -> str:
     """One plain sentence for a two-model run, generated from the stored results."""
     if len(run.config.model_ids) != 2:
-        return "Pick two models to see a direct comparison." if len(run.config.model_ids) == 1 else (
+        return "Only one model was run, so there is nothing to compare." if len(run.config.model_ids) == 1 else (
             "Several models were compared; treat each pairwise difference as exploratory.")
     result = compare(run, outcomes, *run.config.model_ids)
     if result.difference is None:

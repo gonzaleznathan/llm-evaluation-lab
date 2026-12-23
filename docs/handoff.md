@@ -1,0 +1,58 @@
+# Handoff: 23 December 2026
+
+## Acceptance tests
+
+| # | Requirement | Status | Evidence |
+|---|---|---|---|
+| 1 | 60+ unique valid cases in 3+ categories; bad schema and duplicate IDs rejected | **Passing** | 72 cases, 24 per category; `tests/test_core.py` |
+| 2 | Three evaluators handle correct, wrong and malformed replies; valid JSON with wrong fields fails | **Passing** | `tests/test_core.py` |
+| 3 | Two offline baselines finish the same cases, are stored and compared; same seed gives identical scores | **Passing** | `tests/test_integration.py`, `tests/test_app.py`, checked in a browser |
+| 4 | Failures stay visible, lower all-attempt success, have no invented tokens; budget stops calls | **Passing** | `tests/test_evaluation.py` |
+| 5 | Bootstrap repeats for a seed; identical scores give zero difference and width; McNemar hidden when inapplicable | **Passing** | `tests/test_evaluation.py` |
+| 6 | CSV and manifest reproduce summary counts; partial runs show coverage | **Passing** | `tests/test_evaluation.py`; partial run checked in a browser |
+| 7 | Optional live smoke test records provider, model, usage and errors | **Passing** | 6 real requests to `llama3:latest` through Ollama 0.33.3. All reported usage; none failed, so error recording is tested only with simulated faults. |
+
+## Unverified or not done
+
+| Item | Status | Next step |
+|---|---|---|
+| Benchmark of `qwen2.5:1.5b` against `qwen2.5:7b` | Not run: models not downloaded | Approve the 5.7 GB download, then run `python scripts/evaluate.py --live` |
+| Real result on the app's opening screen | Works in tests; no real benchmark to show yet | Copy that run's `bundle.json` into `data/saved_runs/` |
+| Whether the 7B model runs comfortably in 16 GB | Unverified | Confirmed by the benchmark |
+| GitHub Actions workflow | Unverified: never run on GitHub | Push the repository |
+| Public hosting | Unverified: not deployed | Follow [deployment.md](deployment.md) |
+| Clicking downloads and uploading a file in a real browser | Unverified by hand; file contents and parsing are covered by tests | Try each once |
+
+## Commands and results
+
+| Command | Result |
+|---|---|
+| `scripts/check.sh` | Lint clean, 112 tests passed |
+| Same, after a clean install from `requirements.txt` | 112 tests passed, dataset file identical |
+| `python scripts/evaluate.py` | 144 of 144 results; see [sample output](sample_output/report.md) |
+| `python scripts/evaluate.py --live --limit 6` with `LAB_OLLAMA_MODELS=llama3:latest` | 6 of 6 replies, 4 correct |
+
+Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested on Windows or Linux.
+
+## Features
+
+| MVP screen | Included |
+|---|---|
+| Overview | Run list with counts and status, main finding, demo button, how it works, limitations |
+| Dataset builder | Curated suite, JSONL/CSV upload with validation, filters, editable custom set, clear-data control |
+| Run experiment | Models, trials, temperature, seed, limits, worst-case estimate, progress, stop button |
+| Compare | Accuracy, valid JSON, coverage, latency, cost, four charts, paired statistics |
+| Failure explorer | Filters, prompt, expected, raw and parsed replies, reasons, side-by-side view |
+| Export | Report, CSV, manifest, reopenable bundle |
+
+## Known limitations
+
+- Requests run one at a time by design.
+- Commits use a placeholder email. Change it before publishing if you want them linked to a GitHub profile.
+- See [case_study.md](case_study.md) for the limits of the method.
+
+## Recommended next steps
+
+1. Run the two-model benchmark and add its results to the README and case study.
+2. Reproduce one result yourself and rehearse [demo_script.md](demo_script.md).
+3. Choose a license, set the commit email, then publish.

@@ -1,6 +1,6 @@
 # Implementation Plan: LLM Evaluation Lab
 
-Status: **approved 2026-12-23; build in progress**. Model downloads are confirmed separately.
+Status: **approved 2026-12-23; MVP built**. Results are in `docs/handoff.md`; the two-model benchmark is still to run. Model downloads are confirmed separately.
 Source specification: `1_LLM_Evaluation_Lab.md`. Plan date: 2026-12-23.
 
 ## 1. What we are building
