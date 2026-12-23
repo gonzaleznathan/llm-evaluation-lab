@@ -1,0 +1,6 @@
+{
+  "offline/rules-full": {"input_per_million": 1.0, "output_per_million": 4.0, "source": "Simulated price for the offline demo, not a real product", "as_of": "2026-12-23"},
+  "offline/rules-naive": {"input_per_million": 0.1, "output_per_million": 0.4, "source": "Simulated price for the offline demo, not a real product", "as_of": "2026-12-23"},
+  "ollama/qwen2.5:1.5b": {"input_per_million": 0.0, "output_per_million": 0.0, "source": "Runs locally: no API fee; electricity and hardware not included", "as_of": "2026-12-23"},
+  "ollama/qwen2.5:7b": {"input_per_million": 0.0, "output_per_million": 0.0, "source": "Runs locally: no API fee; electricity and hardware not included", "as_of": "2026-12-23"}
+}
