@@ -71,7 +71,7 @@ This runs the linter and all tests, without calling a model.
 - [Demo script](docs/demo_script.md): a 90-second walkthrough
 - [Acceptance tests and handoff](docs/handoff.md): what passes and what is unverified
 - [Public hosting](docs/deployment.md)
-- [Data provenance](data/README.md) and [design decisions](DECISIONS.md)
+- [Data provenance](data/README.md)
 
 This is an independent portfolio project built with AI assistance, not a production service.
 
