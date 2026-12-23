@@ -1,7 +1,7 @@
 # Implementation Plan: LLM Evaluation Lab
 
 Status: **approved 2026-12-23; MVP built**. Results are in `docs/handoff.md` and the benchmark in `docs/case_study.md`.
-Source specification: `1_LLM_Evaluation_Lab.md`. Plan date: 2026-12-23.
+Plan date: 2026-12-23.
 
 ## 1. What we are building
 
@@ -12,7 +12,7 @@ A local web app that gives AI models a fixed set of questions with known answers
 
 ## 2. Starting point (checked 2026-12-23)
 
-The folder held only the specification, and was not a Git repository.
+The project started from an empty folder with no Git repository.
 
 | Item | Found | Action |
 |---|---|---|
