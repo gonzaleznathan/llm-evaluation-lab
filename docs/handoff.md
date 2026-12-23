@@ -10,15 +10,16 @@
 | 4 | Failures stay visible, lower all-attempt success, have no invented tokens; budget stops calls | **Passing** | `tests/test_evaluation.py` |
 | 5 | Bootstrap repeats for a seed; identical scores give zero difference and width; McNemar hidden when inapplicable | **Passing** | `tests/test_evaluation.py` |
 | 6 | CSV and manifest reproduce summary counts; partial runs show coverage | **Passing** | `tests/test_evaluation.py`; partial run checked in a browser |
-| 7 | Optional live smoke test records provider, model, usage and errors | **Passing** | 6 real requests to `llama3:latest` through Ollama 0.33.3. All reported usage; none failed, so error recording is tested only with simulated faults. |
+| 7 | Optional live smoke test records provider, model, usage and errors | **Passing** | Small capped runs of `llama3:latest` and both Qwen models through Ollama 0.33.3. All replies reported usage; none failed, so error recording is tested only with simulated faults. |
+
+## Real benchmark
+
+`qwen2.5:1.5b` got 52 / 72 and `qwen2.5:7b` got 59 / 72. The difference is borderline; see the [case study](case_study.md). It is saved in `data/saved_runs/` and opens on the app's first screen. Memory swapping did not increase during the runs.
 
 ## Unverified or not done
 
 | Item | Status | Next step |
 |---|---|---|
-| Benchmark of `qwen2.5:1.5b` against `qwen2.5:7b` | Not run: models not downloaded | Approve the 5.7 GB download, then run `python scripts/evaluate.py --live` |
-| Real result on the app's opening screen | Works in tests; no real benchmark to show yet | Copy that run's `bundle.json` into `data/saved_runs/` |
-| Whether the 7B model runs comfortably in 16 GB | Unverified | Confirmed by the benchmark |
 | GitHub Actions workflow | Unverified: never run on GitHub | Push the repository |
 | Public hosting | Unverified: not deployed | Follow [deployment.md](deployment.md) |
 | Clicking downloads and uploading a file in a real browser | Unverified by hand; file contents and parsing are covered by tests | Try each once |
@@ -27,10 +28,11 @@
 
 | Command | Result |
 |---|---|
-| `scripts/check.sh` | Lint clean, 112 tests passed |
-| Same, after a clean install from `requirements.txt` | 112 tests passed, dataset file identical |
+| `scripts/check.sh` | Lint clean, 114 tests passed |
+| Same, after a clean install from `requirements.txt`, before the benchmark was added | 112 tests passed, dataset file identical |
 | `python scripts/evaluate.py` | 144 of 144 results; see [sample output](sample_output/report.md) |
 | `python scripts/evaluate.py --live --limit 6` with `LAB_OLLAMA_MODELS=llama3:latest` | 6 of 6 replies, 4 correct |
+| `python scripts/evaluate.py --live`, run twice | 144 of 144 replies each time, identical text |
 
 Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested on Windows or Linux.
 
@@ -53,6 +55,6 @@ Tested on macOS 26.6.2, Apple M1 Pro, Python 3.12.15 (Intel build). Not tested o
 
 ## Recommended next steps
 
-1. Run the two-model benchmark and add its results to the README and case study.
+1. Add more and harder cases to settle the borderline result.
 2. Reproduce one result yourself and rehearse [demo_script.md](demo_script.md).
 3. Choose a license, set the commit email, then publish.

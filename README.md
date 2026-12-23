@@ -2,11 +2,18 @@
 
 Compare language models on questions with known answers, and see how certain the difference is.
 
-**Try it in two minutes, with no AI model, API key or network:** open the app and press **Load demo**.
+**Result:** on 72 questions, the larger of two open models was 9.7 points more accurate, but the evidence is borderline and it took about 3.7 times as long to reply.
 
-![Compare screen showing the simulated offline demo](docs/images/compare.jpg)
+| Real models, run locally on an Apple M1 Pro, 23 December 2026 | Correct | Accuracy | Median reply |
+|---|---|---|---|
+| `qwen2.5:1.5b` | 52 / 72 | 72.2% | 136 ms |
+| `qwen2.5:7b` | 59 / 72 | 81.9% | 497 ms |
 
-*The screenshot shows the offline demo, which compares two rule-based programs and is labeled as simulated. A two-model benchmark with real models has not been run yet.*
+Difference: 9.7 points, 95% interval 1.4 to 18.1, McNemar exact p = 0.065. [Full report](docs/benchmark/report.md) · [Case study](docs/case_study.md)
+
+![Compare screen showing the saved Qwen benchmark](docs/images/compare.jpg)
+
+**Try it in two minutes, with no AI model, API key or network:** open the app to explore the saved benchmark, or press **Load demo** to run two rule-based programs, labeled as simulated.
 
 ## Why it is more than a leaderboard
 

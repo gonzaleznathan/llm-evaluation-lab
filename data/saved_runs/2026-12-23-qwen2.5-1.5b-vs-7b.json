@@ -1,0 +1,5262 @@
+{
+ "format": 1,
+ "run": {
+  "run_id": "run-20261223-171728-3c6416",
+  "config": {
+   "model_ids": [
+    "ollama/qwen2.5:1.5b",
+    "ollama/qwen2.5:7b"
+   ],
+   "dataset_name": "Curated synthetic suite",
+   "dataset_hash": "818e776125b27a0b206edf2c0fe161c34ad4763efc9b50b8fdbfd05d75460bea",
+   "case_ids": [
+    "num-001",
+    "num-002",
+    "num-003",
+    "num-004",
+    "num-005",
+    "num-006",
+    "num-007",
+    "num-008",
+    "num-009",
+    "num-010",
+    "num-011",
+    "num-012",
+    "num-013",
+    "num-014",
+    "num-015",
+    "num-016",
+    "num-017",
+    "num-018",
+    "num-019",
+    "num-020",
+    "num-021",
+    "num-022",
+    "num-023",
+    "num-024",
+    "cls-001",
+    "cls-002",
+    "cls-003",
+    "cls-004",
+    "cls-005",
+    "cls-006",
+    "cls-007",
+    "cls-008",
+    "cls-009",
+    "cls-010",
+    "cls-011",
+    "cls-012",
+    "cls-013",
+    "cls-014",
+    "cls-015",
+    "cls-016",
+    "cls-017",
+    "cls-018",
+    "cls-019",
+    "cls-020",
+    "cls-021",
+    "cls-022",
+    "cls-023",
+    "cls-024",
+    "json-001",
+    "json-002",
+    "json-003",
+    "json-004",
+    "json-005",
+    "json-006",
+    "json-007",
+    "json-008",
+    "json-009",
+    "json-010",
+    "json-011",
+    "json-012",
+    "json-013",
+    "json-014",
+    "json-015",
+    "json-016",
+    "json-017",
+    "json-018",
+    "json-019",
+    "json-020",
+    "json-021",
+    "json-022",
+    "json-023",
+    "json-024"
+   ],
+   "trials": 1,
+   "temperature": 0.0,
+   "seed": 42,
+   "max_output_tokens": 256,
+   "timeout_s": 60.0,
+   "max_retries": 1,
+   "budget": {
+    "max_requests": 500,
+    "max_tokens": 500000,
+    "max_cost_usd": null
+   },
+   "prices": {
+    "ollama/qwen2.5:1.5b": {
+     "input_per_million": 0.0,
+     "output_per_million": 0.0,
+     "source": "Runs locally: no API fee; electricity and hardware not included",
+     "as_of": "2026-12-23"
+    },
+    "ollama/qwen2.5:7b": {
+     "input_per_million": 0.0,
+     "output_per_million": 0.0,
+     "source": "Runs locally: no API fee; electricity and hardware not included",
+     "as_of": "2026-12-23"
+    }
+   },
+   "evaluator_version": "1.0.0"
+  },
+  "status": "completed",
+  "started_at": "2026-12-23T17:17:28+00:00",
+  "completed_at": "2026-12-23T17:18:35+00:00",
+  "environment": {
+   "system": "Darwin 25.6.0",
+   "python": "3.12.15",
+   "chip": "Apple M1 Pro",
+   "memory_bytes": "17179869184"
+  },
+  "model_details": {
+   "ollama/qwen2.5:1.5b": {
+    "provider": "ollama",
+    "kind": "real local model",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "parameter_size": "1.5B",
+    "quantization": "Q4_K_M",
+    "ollama_version": "0.33.3",
+    "context_tokens": 8192
+   },
+   "ollama/qwen2.5:7b": {
+    "provider": "ollama",
+    "kind": "real local model",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "parameter_size": "7.6B",
+    "quantization": "Q4_K_M",
+    "ollama_version": "0.33.3",
+    "context_tokens": 8192
+   }
+  },
+  "note": null,
+  "recorded": false
+ },
+ "dataset": {
+  "name": "Curated synthetic suite",
+  "source": "fixture",
+  "cases": [
+   {
+    "case_id": "num-001",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 82 notebooks at $35 each. What was the total in dollars? Reply with only the number.",
+    "expected": 2870,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-002",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 20 lamps at $38 each. What was the total in dollars? Reply with only the number.",
+    "expected": 760,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-003",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 25 kettles at $9 each. What was the total in dollars? Reply with only the number.",
+    "expected": 225,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-004",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 27 backpacks at $13 each. What was the total in dollars? Reply with only the number.",
+    "expected": 351,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-005",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 82 chairs at $44 each. What was the total in dollars? Reply with only the number.",
+    "expected": 3608,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-006",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 47 monitors at $35 each. What was the total in dollars? Reply with only the number.",
+    "expected": 1645,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-007",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 15 mugs at $48 each. What was the total in dollars? Reply with only the number.",
+    "expected": 720,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-008",
+    "category": "numeric_qa",
+    "difficulty": "easy",
+    "input": "A shop sold 55 cables at $5 each. What was the total in dollars? Reply with only the number.",
+    "expected": 275,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multiplication"
+    ]
+   },
+   {
+    "case_id": "num-009",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nSOUTH | 177\nEast  | 89\nEast | 102\nWEST  | 34\nWest | 60\nNorth  | 79\n\nIgnoring letter case, what is the total number of units for region North? Reply with only the number.",
+    "expected": 79,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-010",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nWEST | 34\nSouth  | 175\nEast | 134\nSOUTH  | 15\nNorth | 22\nWest  | 132\n\nIgnoring letter case, what is the total number of units for region South? Reply with only the number.",
+    "expected": 190,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-011",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nNORTH | 41\nSouth  | 30\nSouth | 20\nEAST  | 166\nWest | 92\nEast  | 37\n\nIgnoring letter case, what is the total number of units for region East? Reply with only the number.",
+    "expected": 203,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-012",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nNORTH | 157\nEast  | 75\nEast | 114\nWEST  | 114\nSouth | 118\nNorth  | 58\n\nIgnoring letter case, what is the total number of units for region West? Reply with only the number.",
+    "expected": 114,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-013",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nNORTH | 156\nEast  | 17\nSouth | 79\nSOUTH  | 125\nWest | 74\nEast  | 28\n\nIgnoring letter case, what is the total number of units for region North? Reply with only the number.",
+    "expected": 156,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-014",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nSOUTH | 141\nWest  | 58\nEast | 78\nWEST  | 57\nNorth | 145\nNorth  | 98\n\nIgnoring letter case, what is the total number of units for region South? Reply with only the number.",
+    "expected": 141,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-015",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nEAST | 31\nSouth  | 168\nSouth | 142\nEAST  | 56\nWest | 119\nNorth  | 144\n\nIgnoring letter case, what is the total number of units for region East? Reply with only the number.",
+    "expected": 87,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-016",
+    "category": "numeric_qa",
+    "difficulty": "medium",
+    "input": "Region | Units\nEAST | 167\nSouth  | 175\nEast | 82\nWEST  | 92\nNorth | 59\nSouth  | 153\n\nIgnoring letter case, what is the total number of units for region West? Reply with only the number.",
+    "expected": 92,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "table",
+     "mixed_case"
+    ]
+   },
+   {
+    "case_id": "num-017",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "An item costs $126. Apply a 10% discount, then add 4% tax to the discounted price. What is the final price in dollars, rounded to 2 decimals? Reply with only the number.",
+    "expected": 117.94,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multi_step"
+    ]
+   },
+   {
+    "case_id": "num-018",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "An item costs $69. Apply a 25% discount, then add 6% tax to the discounted price. What is the final price in dollars, rounded to 2 decimals? Reply with only the number.",
+    "expected": 54.86,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multi_step"
+    ]
+   },
+   {
+    "case_id": "num-019",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "An item costs $75. Apply a 15% discount, then add 8% tax to the discounted price. What is the final price in dollars, rounded to 2 decimals? Reply with only the number.",
+    "expected": 68.85,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multi_step"
+    ]
+   },
+   {
+    "case_id": "num-020",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "An item costs $183. Apply a 10% discount, then add 6% tax to the discounted price. What is the final price in dollars, rounded to 2 decimals? Reply with only the number.",
+    "expected": 174.58,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "multi_step"
+    ]
+   },
+   {
+    "case_id": "num-021",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "Sensor readings: 12.5, 40.3, 13, n/a, 77.9, 34.4. Leave out any n/a entries. What is the mean of the remaining readings, rounded to 2 decimals? Reply with only the number.",
+    "expected": 35.62,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "num-022",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "Sensor readings: 31.1, 96.1, 14.7, 89.1, n/a, 56.8. Leave out any n/a entries. What is the mean of the remaining readings, rounded to 2 decimals? Reply with only the number.",
+    "expected": 57.56,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "num-023",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "Sensor readings: 45.2, n/a, 13.2, 82.6, 51.9, 78.8. Leave out any n/a entries. What is the mean of the remaining readings, rounded to 2 decimals? Reply with only the number.",
+    "expected": 54.34,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "num-024",
+    "category": "numeric_qa",
+    "difficulty": "hard",
+    "input": "Sensor readings: 48.2, 50.1, 69.9, n/a, 66.7, 20.1. Leave out any n/a entries. What is the mean of the remaining readings, rounded to 2 decimals? Reply with only the number.",
+    "expected": 51.0,
+    "evaluator_type": "numeric_tolerance",
+    "evaluator_config": {
+     "atol": 0.0101
+    },
+    "tags": [
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "cls-001",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: I need a refund for my last order.",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-002",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: My password stopped working today.",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-003",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The package arrived with a torn corner.",
+    "expected": "SHIPPING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-004",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: What are your opening hours?",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-005",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: Please send the invoice again.",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-006",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The login page shows an error.",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-007",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: When is my delivery due?",
+    "expected": "SHIPPING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-008",
+    "category": "classification",
+    "difficulty": "easy",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: Do you sell gift cards?",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "single_rule"
+    ]
+   },
+   {
+    "case_id": "cls-009",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket:   please   REFUND me,   thanks ",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-010",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: PASSWORD reset link   expired",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-011",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: wHeRe is my PaCkAgE?",
+    "expected": "SHIPPING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-012",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket:    Can I change   my username? ",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-013",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: INVOICE total looks wrong",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-014",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: LoGiN fails on my phone",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-015",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: DELIVERY driver left it outside!",
+    "expected": "SHIPPING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-016",
+    "category": "classification",
+    "difficulty": "medium",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The app   crashes when I open settings",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "mixed_case",
+     "whitespace"
+    ]
+   },
+   {
+    "case_id": "cls-017",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: My package never came, so I want a refund.",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-018",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: I cannot reach the login page to track my delivery.",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-019",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The delivery was fine, but the invoice has the wrong address.",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-020",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: I was charged twice and want my money back.",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-021",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: I forgot my password and need an old invoice.",
+    "expected": "BILLING",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-022",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: I am locked out of my account.",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-023",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The courier lost my parcel.",
+    "expected": "OTHER",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "cls-024",
+    "category": "classification",
+    "difficulty": "hard",
+    "input": "Classify the support ticket. Check the rules in order and use the first one that applies. Ignore letter case.\n1. BILLING if the text contains the word \"refund\" or \"invoice\"\n2. ACCESS if the text contains the word \"password\" or \"login\"\n3. SHIPPING if the text contains the word \"package\" or \"delivery\"\n4. OTHER if none of the above apply\nReply with only the label.\n\nTicket: The package label shows my login name.",
+    "expected": "ACCESS",
+    "evaluator_type": "exact_match",
+    "evaluator_config": {
+     "lowercase": true,
+     "collapse_whitespace": true,
+     "strip_trailing_punctuation": true
+    },
+    "tags": [
+     "ambiguous"
+    ]
+   },
+   {
+    "case_id": "json-001",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Quinn Harper\nitem: kettles\nquantity: 16\ncity: Chicago",
+    "expected": {
+     "customer": "Quinn Harper",
+     "item": "kettles",
+     "quantity": 16,
+     "city": "Chicago"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-002",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Jordan Lee\nitem: kettles\nquantity: 11\ncity: Denver",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "kettles",
+     "quantity": 11,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-003",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Morgan Diaz\nitem: monitors\nquantity: 46\ncity: Seattle",
+    "expected": {
+     "customer": "Morgan Diaz",
+     "item": "monitors",
+     "quantity": 46,
+     "city": "Seattle"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-004",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Riley Chen\nitem: kettles\nquantity: 42\ncity: Denver",
+    "expected": {
+     "customer": "Riley Chen",
+     "item": "kettles",
+     "quantity": 42,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-005",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Morgan Diaz\nitem: kettles\nquantity: 18\ncity: Chicago",
+    "expected": {
+     "customer": "Morgan Diaz",
+     "item": "kettles",
+     "quantity": 18,
+     "city": "Chicago"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-006",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Jordan Lee\nitem: lamps\nquantity: 21\ncity: Seattle",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "lamps",
+     "quantity": 21,
+     "city": "Seattle"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-007",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Riley Chen\nitem: kettles\nquantity: 31\ncity: Denver",
+    "expected": {
+     "customer": "Riley Chen",
+     "item": "kettles",
+     "quantity": 31,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-008",
+    "category": "json_extraction",
+    "difficulty": "easy",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\ncustomer: Avery Stone\nitem: chairs\nquantity: 17\ncity: Austin",
+    "expected": {
+     "customer": "Avery Stone",
+     "item": "chairs",
+     "quantity": 17,
+     "city": "Austin"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "key_value"
+    ]
+   },
+   {
+    "case_id": "json-009",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nAvery Stone from Denver ordered 55 chairs.",
+    "expected": {
+     "customer": "Avery Stone",
+     "item": "chairs",
+     "quantity": 55,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose"
+    ]
+   },
+   {
+    "case_id": "json-010",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nJordan Lee ordered 21 mugs.",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "mugs",
+     "quantity": 21,
+     "city": null
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose",
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "json-011",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nJordan Lee from Boston ordered 17 lamps.",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "lamps",
+     "quantity": 17,
+     "city": "Boston"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose"
+    ]
+   },
+   {
+    "case_id": "json-012",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nCasey Patel ordered 19 backpacks.",
+    "expected": {
+     "customer": "Casey Patel",
+     "item": "backpacks",
+     "quantity": 19,
+     "city": null
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose",
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "json-013",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nAvery Stone from Seattle ordered 46 lamps.",
+    "expected": {
+     "customer": "Avery Stone",
+     "item": "lamps",
+     "quantity": 46,
+     "city": "Seattle"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose"
+    ]
+   },
+   {
+    "case_id": "json-014",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nAvery Stone ordered 41 notebooks.",
+    "expected": {
+     "customer": "Avery Stone",
+     "item": "notebooks",
+     "quantity": 41,
+     "city": null
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose",
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "json-015",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nMorgan Diaz from Denver ordered 29 notebooks.",
+    "expected": {
+     "customer": "Morgan Diaz",
+     "item": "notebooks",
+     "quantity": 29,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose"
+    ]
+   },
+   {
+    "case_id": "json-016",
+    "category": "json_extraction",
+    "difficulty": "medium",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nRiley Chen ordered 51 notebooks.",
+    "expected": {
+     "customer": "Riley Chen",
+     "item": "notebooks",
+     "quantity": 51,
+     "city": null
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "prose",
+     "missing_value"
+    ]
+   },
+   {
+    "case_id": "json-017",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nRiley Chen from Boston ordered 29 lamps. Correction: the quantity is 23.",
+    "expected": {
+     "customer": "Riley Chen",
+     "item": "lamps",
+     "quantity": 23,
+     "city": "Boston"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "correction"
+    ]
+   },
+   {
+    "case_id": "json-018",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nQuinn Harper from Austin ordered 44 lamps. Correction: the quantity is 41.",
+    "expected": {
+     "customer": "Quinn Harper",
+     "item": "lamps",
+     "quantity": 41,
+     "city": "Austin"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "correction"
+    ]
+   },
+   {
+    "case_id": "json-019",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nMorgan Diaz from Boston ordered 41 lamps. Correction: the quantity is 40.",
+    "expected": {
+     "customer": "Morgan Diaz",
+     "item": "lamps",
+     "quantity": 40,
+     "city": "Boston"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "correction"
+    ]
+   },
+   {
+    "case_id": "json-020",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\nJordan Lee from Tampa ordered 7 lamps. Correction: the quantity is 2.",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "lamps",
+     "quantity": 2,
+     "city": "Tampa"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "correction"
+    ]
+   },
+   {
+    "case_id": "json-021",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\n{\"customer\": \"Jordan Lee\", \"item\": \"kettles\", quantity: 29, \"city\": \"Austin\",,",
+    "expected": {
+     "customer": "Jordan Lee",
+     "item": "kettles",
+     "quantity": 29,
+     "city": "Austin"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "malformed_json"
+    ]
+   },
+   {
+    "case_id": "json-022",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\n{\"customer\": \"Avery Stone\", \"item\": \"chairs\", quantity: 7, \"city\": \"Tampa\",,",
+    "expected": {
+     "customer": "Avery Stone",
+     "item": "chairs",
+     "quantity": 7,
+     "city": "Tampa"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "malformed_json"
+    ]
+   },
+   {
+    "case_id": "json-023",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\n{\"customer\": \"Quinn Harper\", \"item\": \"lamps\", quantity: 45, \"city\": \"Seattle\",,",
+    "expected": {
+     "customer": "Quinn Harper",
+     "item": "lamps",
+     "quantity": 45,
+     "city": "Seattle"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "malformed_json"
+    ]
+   },
+   {
+    "case_id": "json-024",
+    "category": "json_extraction",
+    "difficulty": "hard",
+    "input": "Extract the order as one JSON object with exactly these keys: customer (text), item (text), quantity (whole number), city (text, or null if not stated). If the text contains a correction, use the corrected value. Reply with only the JSON.\n\nOrder:\n{\"customer\": \"Morgan Diaz\", \"item\": \"cables\", quantity: 12, \"city\": \"Denver\",,",
+    "expected": {
+     "customer": "Morgan Diaz",
+     "item": "cables",
+     "quantity": 12,
+     "city": "Denver"
+    },
+    "evaluator_type": "json_schema",
+    "evaluator_config": {
+     "json_schema": {
+      "type": "object",
+      "properties": {
+       "customer": {
+        "type": "string"
+       },
+       "item": {
+        "type": "string"
+       },
+       "quantity": {
+        "type": "integer"
+       },
+       "city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "customer",
+       "item",
+       "quantity",
+       "city"
+      ],
+      "additionalProperties": false
+     },
+     "compare_fields": [
+      "customer",
+      "item",
+      "quantity",
+      "city"
+     ],
+     "allow_code_fence": true
+    },
+    "tags": [
+     "malformed_json"
+    ]
+   }
+  ],
+  "dataset_hash": "818e776125b27a0b206edf2c0fe161c34ad4763efc9b50b8fdbfd05d75460bea"
+ },
+ "outcomes": [
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-001",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "2930",
+   "parsed_value": 2930.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 2870, off by 60",
+   "latency_ms": 97.78350032866001,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-002",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "760",
+   "parsed_value": 760.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 94.23083299770951,
+   "input_tokens": 54,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-003",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "225",
+   "parsed_value": 225.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 96.6176250949502,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-004",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "351",
+   "parsed_value": 351.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 97.43495797738433,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-005",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "3608",
+   "parsed_value": 3608.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 97.62599971145391,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-006",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "1645",
+   "parsed_value": 1645.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 102.77820797637105,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-007",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "240",
+   "parsed_value": 240.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 720, off by 480",
+   "latency_ms": 89.32258374989033,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-008",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "275",
+   "parsed_value": 275.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 87.0410418137908,
+   "input_tokens": 53,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-009",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "79",
+   "parsed_value": 79.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 125.29645813629031,
+   "input_tokens": 95,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-010",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "175",
+   "parsed_value": 175.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 190, off by 15",
+   "latency_ms": 136.61141600459814,
+   "input_tokens": 96,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-011",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "513",
+   "parsed_value": 513.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 203, off by 310",
+   "latency_ms": 140.23366710171103,
+   "input_tokens": 95,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-012",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "114",
+   "parsed_value": 114.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 143.1292500346899,
+   "input_tokens": 97,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-013",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "156",
+   "parsed_value": 156.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 112.2015411965549,
+   "input_tokens": 96,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-014",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "141",
+   "parsed_value": 141.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 113.26287500560284,
+   "input_tokens": 95,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-015",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "187",
+   "parsed_value": 187.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 87, off by 100",
+   "latency_ms": 139.23733308911324,
+   "input_tokens": 98,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-016",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "92",
+   "parsed_value": 92.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 131.09974982216954,
+   "input_tokens": 96,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-017",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "125.44",
+   "parsed_value": 125.44,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 117.94, off by 7.5",
+   "latency_ms": 150.70887515321374,
+   "input_tokens": 75,
+   "output_tokens": 7,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-018",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "61.38",
+   "parsed_value": 61.38,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 54.86, off by 6.52",
+   "latency_ms": 137.15212512761354,
+   "input_tokens": 74,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-019",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "84.38",
+   "parsed_value": 84.38,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 68.85, off by 15.53",
+   "latency_ms": 135.15966711565852,
+   "input_tokens": 74,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-020",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "189.54",
+   "parsed_value": 189.54,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 174.58, off by 14.96",
+   "latency_ms": 143.93279096111655,
+   "input_tokens": 75,
+   "output_tokens": 7,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-021",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "30.34",
+   "parsed_value": 30.34,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 35.62, off by 5.28",
+   "latency_ms": 165.96112493425608,
+   "input_tokens": 90,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-022",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "80.04",
+   "parsed_value": 80.04,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 57.56, off by 22.48",
+   "latency_ms": 159.08712474629283,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-023",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "60.40",
+   "parsed_value": 60.4,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 54.34, off by 6.06",
+   "latency_ms": 160.63949977979064,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-024",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "52.45",
+   "parsed_value": 52.45,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 51.0, off by 1.45",
+   "latency_ms": 239.78550033643842,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-001",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 151.02470805868506,
+   "input_tokens": 127,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-002",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 69.21783275902271,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-003",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 79.49908403679729,
+   "input_tokens": 126,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-004",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 67.06262519583106,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-005",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 79.79108300060034,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-006",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 66.77812477573752,
+   "input_tokens": 125,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-007",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 78.25862523168325,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-008",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 64.96554194018245,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-009",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 81.9275421090424,
+   "input_tokens": 128,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-010",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 68.54937504976988,
+   "input_tokens": 123,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-011",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 77.69858278334141,
+   "input_tokens": 129,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-012",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 65.87341707199812,
+   "input_tokens": 127,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-013",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 77.44129095226526,
+   "input_tokens": 123,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-014",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 65.91058429330587,
+   "input_tokens": 125,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-015",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 77.97020906582475,
+   "input_tokens": 125,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-016",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 65.50337513908744,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-017",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 79.31045815348625,
+   "input_tokens": 129,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-018",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 68.66187509149313,
+   "input_tokens": 129,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-019",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'billing'",
+   "latency_ms": 72.80241698026657,
+   "input_tokens": 131,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-020",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 81.63570798933506,
+   "input_tokens": 128,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-021",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'billing'",
+   "latency_ms": 65.96945784986019,
+   "input_tokens": 128,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-022",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 66.18758384138346,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-023",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 78.10279168188572,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-024",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 65.25854207575321,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-001",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Quinn Harper\",\n  \"item\": \"kettles\",\n  \"quantity\": 16,\n  \"city\": \"Chicago\"\n}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "kettles",
+    "quantity": 16,
+    "city": "Chicago"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 490.4173342511058,
+   "input_tokens": 103,
+   "output_tokens": 36,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-002",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"kettles\",\n  \"quantity\": 11,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "kettles",
+    "quantity": 11,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 427.5124161504209,
+   "input_tokens": 103,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-003",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Morgan Diaz\",\n  \"item\": \"monitors\",\n  \"quantity\": 46,\n  \"city\": \"Seattle\"\n}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "monitors",
+    "quantity": 46,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 425.4956250078976,
+   "input_tokens": 101,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-004",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Riley Chen\",\n  \"item\": \"kettles\",\n  \"quantity\": 42,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "kettles",
+    "quantity": 42,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 447.2576668485999,
+   "input_tokens": 103,
+   "output_tokens": 36,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-005",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Morgan Diaz\",\n  \"item\": \"kettles\",\n  \"quantity\": 18,\n  \"city\": \"Chicago\"\n}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "kettles",
+    "quantity": 18,
+    "city": "Chicago"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 435.86604157462716,
+   "input_tokens": 103,
+   "output_tokens": 36,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-006",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"lamps\",\n  \"quantity\": 21,\n  \"city\": \"Seattle\"\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "lamps",
+    "quantity": 21,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 413.69837522506714,
+   "input_tokens": 101,
+   "output_tokens": 34,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-007",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Riley Chen\",\n  \"item\": \"kettles\",\n  \"quantity\": 31,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "kettles",
+    "quantity": 31,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 436.1633751541376,
+   "input_tokens": 103,
+   "output_tokens": 36,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-008",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Avery Stone\",\n  \"item\": \"chairs\",\n  \"quantity\": 17,\n  \"city\": \"Austin\"\n}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 17,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 423.852332867682,
+   "input_tokens": 101,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-009",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Avery Stone\",\n  \"item\": \"chairs\",\n  \"quantity\": 55,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 55,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 427.21958365291357,
+   "input_tokens": 94,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-010",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"mugs\",\n  \"quantity\": 21,\n  \"city\": null\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "mugs",
+    "quantity": 21,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 404.46104062721133,
+   "input_tokens": 92,
+   "output_tokens": 33,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-011",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"lamps\",\n  \"quantity\": 17,\n  \"city\": \"Boston\"\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "lamps",
+    "quantity": 17,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 420.21650029346347,
+   "input_tokens": 93,
+   "output_tokens": 34,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-012",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Casey Patel\",\n  \"item\": \"backpacks\",\n  \"quantity\": 19,\n  \"city\": null\n}",
+   "parsed_value": {
+    "customer": "Casey Patel",
+    "item": "backpacks",
+    "quantity": 19,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 424.6660000644624,
+   "input_tokens": 93,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-013",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Avery Stone\",\n  \"item\": \"lamps\",\n  \"quantity\": 46,\n  \"city\": \"Seattle\"\n}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "lamps",
+    "quantity": 46,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 425.4257921129465,
+   "input_tokens": 94,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-014",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Avery Stone\",\n  \"item\": \"notebooks\",\n  \"quantity\": 41,\n  \"city\": null\n}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "notebooks",
+    "quantity": 41,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 432.09912488237023,
+   "input_tokens": 92,
+   "output_tokens": 34,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-015",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Morgan Diaz\",\n  \"item\": \"notebooks\",\n  \"quantity\": 29,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "notebooks",
+    "quantity": 29,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 427.1796252578497,
+   "input_tokens": 94,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-016",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Riley Chen\",\n  \"item\": \"notebooks\",\n  \"quantity\": 51,\n  \"city\": null\n}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "notebooks",
+    "quantity": 51,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 417.4421667121351,
+   "input_tokens": 92,
+   "output_tokens": 34,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-017",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "```json\n{\n  \"customer\": \"Riley Chen\",\n  \"item\": \"lamps\",\n  \"quantity\": 23,\n  \"city\": \"Boston\"\n}\n```",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "lamps",
+    "quantity": 23,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 470.4350000247359,
+   "input_tokens": 103,
+   "output_tokens": 39,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-018",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Quinn Harper\",\n  \"item\": \"lamps\",\n  \"quantity\": 41,\n  \"city\": \"Austin\"\n}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "lamps",
+    "quantity": 41,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 427.15154215693474,
+   "input_tokens": 103,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-019",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Morgan Diaz\",\n  \"item\": \"lamps\",\n  \"quantity\": 40,\n  \"city\": \"Boston\"\n}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "lamps",
+    "quantity": 40,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 430.7645410299301,
+   "input_tokens": 103,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-020",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"lamps\",\n  \"quantity\": 2,\n  \"city\": \"Tampa\"\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "lamps",
+    "quantity": 2,
+    "city": "Tampa"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 411.4451250061393,
+   "input_tokens": 100,
+   "output_tokens": 34,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-021",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Jordan Lee\",\n  \"item\": \"kettles\",\n  \"quantity\": 29,\n  \"city\": \"Austin\"\n}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "kettles",
+    "quantity": 29,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 452.75991689413786,
+   "input_tokens": 111,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-022",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Avery Stone\",\n  \"item\": \"chairs\",\n  \"quantity\": 7,\n  \"city\": \"Tampa\"\n}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 7,
+    "city": "Tampa"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 425.2398330718279,
+   "input_tokens": 111,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-023",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Quinn Harper\",\n  \"item\": \"lamps\",\n  \"quantity\": 45,\n  \"city\": \"Seattle\"\n}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "lamps",
+    "quantity": 45,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 441.8217916972935,
+   "input_tokens": 111,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-024",
+   "model_id": "ollama/qwen2.5:1.5b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\n  \"customer\": \"Morgan Diaz\",\n  \"item\": \"cables\",\n  \"quantity\": 12,\n  \"city\": \"Denver\"\n}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "cables",
+    "quantity": 12,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 426.0289156809449,
+   "input_tokens": 111,
+   "output_tokens": 35,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-001",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "2870",
+   "parsed_value": 2870.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 327.3083749227226,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-002",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "760",
+   "parsed_value": 760.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 287.28858288377523,
+   "input_tokens": 54,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-003",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "225",
+   "parsed_value": 225.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 285.78299982473254,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-004",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "351",
+   "parsed_value": 351.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 286.7402504198253,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-005",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "3648",
+   "parsed_value": 3648.0,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 3608, off by 40",
+   "latency_ms": 325.7273747585714,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-006",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "1645",
+   "parsed_value": 1645.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 327.1321249194443,
+   "input_tokens": 54,
+   "output_tokens": 5,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-007",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "720",
+   "parsed_value": 720.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 289.2437921836972,
+   "input_tokens": 55,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-008",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "275",
+   "parsed_value": 275.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 288.78333279863,
+   "input_tokens": 53,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-009",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "79",
+   "parsed_value": 79.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 511.8436668999493,
+   "input_tokens": 95,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-010",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "190",
+   "parsed_value": 190.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 550.1558748073876,
+   "input_tokens": 96,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-011",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "203",
+   "parsed_value": 203.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 548.4312083572149,
+   "input_tokens": 95,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-012",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "114",
+   "parsed_value": 114.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 546.51716677472,
+   "input_tokens": 97,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-013",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "156",
+   "parsed_value": 156.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 416.9713328592479,
+   "input_tokens": 96,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-014",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "141",
+   "parsed_value": 141.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 410.3630417957902,
+   "input_tokens": 95,
+   "output_tokens": 4,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-015",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "87",
+   "parsed_value": 87.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 507.14729167521,
+   "input_tokens": 98,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-016",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "92",
+   "parsed_value": 92.0,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 507.2543751448393,
+   "input_tokens": 96,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-017",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "112.56",
+   "parsed_value": 112.56,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 117.94, off by 5.38",
+   "latency_ms": 525.0308341346681,
+   "input_tokens": 75,
+   "output_tokens": 7,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-018",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "55.62",
+   "parsed_value": 55.62,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 54.86, off by 0.76",
+   "latency_ms": 484.1356249526143,
+   "input_tokens": 74,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-019",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "68.85",
+   "parsed_value": 68.85,
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Within tolerance",
+   "latency_ms": 486.2317908555269,
+   "input_tokens": 74,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-020",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "168.30",
+   "parsed_value": 168.3,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 174.58, off by 6.28",
+   "latency_ms": 522.8262497112155,
+   "input_tokens": 75,
+   "output_tokens": 7,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-021",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "35.13",
+   "parsed_value": 35.13,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 35.62, off by 0.49",
+   "latency_ms": 625.8627497591078,
+   "input_tokens": 90,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-022",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "52.47",
+   "parsed_value": 52.47,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 57.56, off by 5.09",
+   "latency_ms": 623.2860842719674,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-023",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "50.23",
+   "parsed_value": 50.23,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 54.34, off by 4.11",
+   "latency_ms": 628.1827911734581,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "num-024",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "46.43",
+   "parsed_value": 46.43,
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 51.0, off by 4.57",
+   "latency_ms": 484.41625013947487,
+   "input_tokens": 92,
+   "output_tokens": 6,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-001",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 630.4528331384063,
+   "input_tokens": 127,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-002",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 210.35558311268687,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-003",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 252.69800005480647,
+   "input_tokens": 126,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-004",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 212.34070789068937,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-005",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 251.04462495073676,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-006",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 214.0686670318246,
+   "input_tokens": 125,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-007",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 252.43808375671506,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-008",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 211.39179076999426,
+   "input_tokens": 124,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-009",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 255.1349583081901,
+   "input_tokens": 128,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-010",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 209.89762479439378,
+   "input_tokens": 123,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-011",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 255.90416695922613,
+   "input_tokens": 129,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-012",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 212.63475017622113,
+   "input_tokens": 127,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-013",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 249.23641700297594,
+   "input_tokens": 123,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-014",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 210.96208272501826,
+   "input_tokens": 125,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-015",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 251.51158310472965,
+   "input_tokens": 125,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-016",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "OTHER",
+   "parsed_value": "other",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 211.66899986565113,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-017",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 254.95500024408102,
+   "input_tokens": 129,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-018",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 213.60491681843996,
+   "input_tokens": 129,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-019",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 257.07095908001065,
+   "input_tokens": 131,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-020",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "BILLING",
+   "parsed_value": "billing",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 253.4044999629259,
+   "input_tokens": 128,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-021",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'billing'",
+   "latency_ms": 215.0457501411438,
+   "input_tokens": 128,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-022",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 212.5928751192987,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-023",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "SHIPPING",
+   "parsed_value": "shipping",
+   "passed": false,
+   "schema_valid": null,
+   "evaluator_reason": "Expected 'other'",
+   "latency_ms": 249.04095893725753,
+   "input_tokens": 124,
+   "output_tokens": 3,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "cls-024",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "ACCESS",
+   "parsed_value": "access",
+   "passed": true,
+   "schema_valid": null,
+   "evaluator_reason": "Matches after configured normalization",
+   "latency_ms": 209.1227499768138,
+   "input_tokens": 126,
+   "output_tokens": 2,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-001",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Quinn Harper\", \"item\": \"kettles\", \"quantity\": 16, \"city\": \"Chicago\"}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "kettles",
+    "quantity": 16,
+    "city": "Chicago"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1573.251583147794,
+   "input_tokens": 103,
+   "output_tokens": 30,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-002",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Jordan Lee\", \"item\": \"kettles\", \"quantity\": 11, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "kettles",
+    "quantity": 11,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1273.6007501371205,
+   "input_tokens": 103,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-003",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Morgan Diaz\", \"item\": \"monitors\", \"quantity\": 46, \"city\": \"Seattle\"}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "monitors",
+    "quantity": 46,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1274.519084021449,
+   "input_tokens": 101,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-004",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Riley Chen\", \"item\": \"kettles\", \"quantity\": 42, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "kettles",
+    "quantity": 42,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1314.8491671308875,
+   "input_tokens": 103,
+   "output_tokens": 30,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-005",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Morgan Diaz\", \"item\": \"kettles\", \"quantity\": 18, \"city\": \"Chicago\"}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "kettles",
+    "quantity": 18,
+    "city": "Chicago"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1315.12491684407,
+   "input_tokens": 103,
+   "output_tokens": 30,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-006",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Jordan Lee\", \"item\": \"lamps\", \"quantity\": 21, \"city\": \"Seattle\"}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "lamps",
+    "quantity": 21,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1235.404709354043,
+   "input_tokens": 101,
+   "output_tokens": 28,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-007",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Riley Chen\", \"item\": \"kettles\", \"quantity\": 31, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "kettles",
+    "quantity": 31,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1316.5490003302693,
+   "input_tokens": 103,
+   "output_tokens": 30,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-008",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Avery Stone\", \"item\": \"chairs\", \"quantity\": 17, \"city\": \"Austin\"}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 17,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1265.9455840475857,
+   "input_tokens": 101,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-009",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Avery Stone\", \"item\": \"chairs\", \"quantity\": 55, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 55,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1279.8796673305333,
+   "input_tokens": 94,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-010",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Jordan Lee\", \"item\": \"mugs\", \"quantity\": 21, \"city\": null}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "mugs",
+    "quantity": 21,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1199.0815419703722,
+   "input_tokens": 92,
+   "output_tokens": 27,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-011",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Jordan Lee\", \"item\": \"lamps\", \"quantity\": 17, \"city\": \"Boston\"}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "lamps",
+    "quantity": 17,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1242.1016246080399,
+   "input_tokens": 93,
+   "output_tokens": 28,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-012",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Casey Patel\", \"item\": \"backpacks\", \"quantity\": 19, \"city\": null}",
+   "parsed_value": {
+    "customer": "Casey Patel",
+    "item": "backpacks",
+    "quantity": 19,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1277.0136669278145,
+   "input_tokens": 93,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-013",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Avery Stone\", \"item\": \"lamps\", \"quantity\": 46, \"city\": \"Seattle\"}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "lamps",
+    "quantity": 46,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1279.5575405471027,
+   "input_tokens": 94,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-014",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Avery Stone\", \"item\": \"notebooks\", \"quantity\": 41, \"city\": null}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "notebooks",
+    "quantity": 41,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1235.4667922481894,
+   "input_tokens": 92,
+   "output_tokens": 28,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-015",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Morgan Diaz\", \"item\": \"notebooks\", \"quantity\": 29, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "notebooks",
+    "quantity": 29,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1275.2589578740299,
+   "input_tokens": 94,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-016",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Riley Chen\", \"item\": \"notebooks\", \"quantity\": 51, \"city\": null}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "notebooks",
+    "quantity": 51,
+    "city": null
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1237.3227500356734,
+   "input_tokens": 92,
+   "output_tokens": 28,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-017",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Riley Chen\", \"item\": \"lamps\", \"quantity\": 23, \"city\": \"Boston\"}",
+   "parsed_value": {
+    "customer": "Riley Chen",
+    "item": "lamps",
+    "quantity": 23,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1271.6305828653276,
+   "input_tokens": 103,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-018",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Quinn Harper\", \"item\": \"lamps\", \"quantity\": 41, \"city\": \"Austin\"}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "lamps",
+    "quantity": 41,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1288.1172080524266,
+   "input_tokens": 103,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-019",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Morgan Diaz\", \"item\": \"lamps\", \"quantity\": 40, \"city\": \"Boston\"}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "lamps",
+    "quantity": 40,
+    "city": "Boston"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1274.4334996677935,
+   "input_tokens": 103,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-020",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "wrong",
+   "response": "{\"customer\": \"Jordan Lee from Tampa\", \"item\": \"lamps\", \"quantity\": 2, \"city\": \"Tampa\"}",
+   "parsed_value": {
+    "customer": "Jordan Lee from Tampa",
+    "item": "lamps",
+    "quantity": 2,
+    "city": "Tampa"
+   },
+   "passed": false,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure, wrong value in: customer",
+   "latency_ms": 1312.4962500296533,
+   "input_tokens": 100,
+   "output_tokens": 30,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-021",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Jordan Lee\", \"item\": \"kettles\", \"quantity\": 29, \"city\": \"Austin\"}",
+   "parsed_value": {
+    "customer": "Jordan Lee",
+    "item": "kettles",
+    "quantity": 29,
+    "city": "Austin"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1411.2047087401152,
+   "input_tokens": 111,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-022",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Avery Stone\", \"item\": \"chairs\", \"quantity\": 7, \"city\": \"Tampa\"}",
+   "parsed_value": {
+    "customer": "Avery Stone",
+    "item": "chairs",
+    "quantity": 7,
+    "city": "Tampa"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1283.867958933115,
+   "input_tokens": 111,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-023",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Quinn Harper\", \"item\": \"lamps\", \"quantity\": 45, \"city\": \"Seattle\"}",
+   "parsed_value": {
+    "customer": "Quinn Harper",
+    "item": "lamps",
+    "quantity": 45,
+    "city": "Seattle"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1270.2885000035167,
+   "input_tokens": 111,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  },
+  {
+   "run_id": "run-20261223-171728-3c6416",
+   "case_id": "json-024",
+   "model_id": "ollama/qwen2.5:7b",
+   "trial_index": 0,
+   "status": "correct",
+   "response": "{\"customer\": \"Morgan Diaz\", \"item\": \"cables\", \"quantity\": 12, \"city\": \"Denver\"}",
+   "parsed_value": {
+    "customer": "Morgan Diaz",
+    "item": "cables",
+    "quantity": 12,
+    "city": "Denver"
+   },
+   "passed": true,
+   "schema_valid": true,
+   "evaluator_reason": "Valid structure and all compared fields match",
+   "latency_ms": 1273.1082080863416,
+   "input_tokens": 111,
+   "output_tokens": 29,
+   "cost_usd": 0.0,
+   "provider_error": null,
+   "finish_reason": "stop",
+   "attempts": 1,
+   "simulated": false
+  }
+ ]
+}

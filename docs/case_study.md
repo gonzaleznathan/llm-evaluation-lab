@@ -33,7 +33,31 @@ One local model, `llama3:latest` (8B, Q4_0), answered 6 cases on an Apple M1 Pro
 
 ### Two-model benchmark
 
-**Not run yet.** It needs `qwen2.5:1.5b` and `qwen2.5:7b`. No figures will appear here until it has been.
+`qwen2.5:1.5b` against `qwen2.5:7b`, all 72 cases, one trial, temperature 0, seed 42, on an Apple M1 Pro with 16 GB of memory, 23 December 2026. Source: [full report](benchmark/report.md).
+
+| | qwen2.5:1.5b | qwen2.5:7b |
+|---|---|---|
+| Correct / attempted | 52 / 72 | 59 / 72 |
+| Accuracy | 72.2% | 81.9% |
+| Classification (24) | 70.8% | 83.3% |
+| JSON extraction (24) | 100.0% | 95.8% |
+| Numeric QA (24) | 45.8% | 66.7% |
+| Valid JSON | 24 / 24 | 24 / 24 |
+| Median / 95th percentile reply | 136 / 444 ms | 497 / 1,315 ms |
+
+No request failed, so accuracy and all-attempt success are equal, and all 72 pairs were compared.
+
+**Finding.** The larger model was 9.7 points more accurate, 95% bootstrap interval 1.4 to 18.1. Only the larger model was right on 9 cases, and only the smaller on 2. McNemar's exact test gives p = 0.065. The interval excludes zero but the exact test misses the usual 0.05 line, so this is **borderline evidence** that the larger model is better on this suite. Its median reply took about 3.7 times as long.
+
+**What went wrong**
+
+- Both models missed all four averages with a missing reading. On the four discount-then-tax cases, the larger got one and the smaller none.
+- Both misread the same four hard tickets, choosing labels by meaning when the written rule asked for specific words.
+- JSON extraction was too easy to separate them. The larger model's one error copied "Jordan Lee from Tampa" as the customer's name.
+
+**Checks.** A second run with the same settings gave identical replies to all 144 requests. The rule-based program `rules-full`, which reads only the prompt, independently reaches every numeric and classification gold answer. The answers behind the hard numeric and hard JSON errors were also rechecked by hand.
+
+**Changed after seeing the result.** The app's headline originally gave only the difference and interval. A sentence was added for cases where the exact test is not below 0.05, which makes this result sound less certain. Scoring, questions and settings were not changed.
 
 ## Failure modes the project handles
 
@@ -44,6 +68,8 @@ One local model, `llama3:latest` (8B, Q4_0), answered 6 cases on an Apple M1 Pro
 ## Limits
 
 - Synthetic templates are narrow. Doing well here does not mean doing well on real work.
+- Models were told to reply with only the answer, so they could not show working. That probably lowers arithmetic scores.
+- Category differences are descriptive only; no tests were run on them.
 - 72 cases can show large differences, not small ones, and per-category samples of 24 are smaller still.
 - The interval covers the choice of cases, not different prompts, model versions or computers.
 - Leaving out failed cases can favor a model that fails on hard questions, so read coverage alongside accuracy.
@@ -52,4 +78,4 @@ One local model, `llama3:latest` (8B, Q4_0), answered 6 cases on an Apple M1 Pro
 
 ## Next steps
 
-Run the two-model benchmark, add cases drawn from openly licensed real text, and test how much results change with prompt wording.
+Add more and harder JSON and arithmetic cases to sharpen the borderline result, add cases drawn from openly licensed real text, and test how much results change with prompt wording.

@@ -8,10 +8,12 @@ from enum import StrEnum
 import numpy as np
 import pytest
 
+from src import config
 from src.core import metrics, reports
 from src.providers.base import ProviderError, ProviderTimeout
 from src.schemas import Budget, RunStatus, Status
-from tests.helpers import run_fake
+from src.storage import Storage
+from tests.helpers import load_fixture, run_fake
 
 
 def by_model(run, data, outcomes):
@@ -182,3 +184,23 @@ def test_summary_survives_a_module_reload(tmp_path):
     twin = StrEnum("Status", {s.name: s.value for s in Status})
     stale = [o.model_copy(update={"status": twin(o.status.value)}) for o in outcomes]
     assert metrics.summarize(run, data.cases, stale) == before and before[0].correct == 12
+
+
+def test_headline_admits_when_the_two_methods_disagree(tmp_path):
+    # Five one-sided wins: the interval excludes zero, but the exact p is 0.0625.
+    run, _, outcomes, _ = run_fake(tmp_path, lambda m, p, _: "no" if m == "a" and int(p.split()[1]) < 5 else "yes")
+    assert metrics.compare(run, outcomes, "fake/a", "fake/b").ci_low > 0
+    assert "borderline: an exact test gives p = 0.062" in metrics.headline(run, outcomes)
+
+
+def test_shipped_benchmark_opens_and_matches_the_docs(tmp_path):
+    storage = Storage(tmp_path / "s.sqlite3")
+    assert reports.import_saved_runs(storage) == []
+    run = next(r for r in storage.list_runs() if not r.simulated)
+    data, outcomes = storage.get_dataset(run.config.dataset_hash), storage.outcomes(run.run_id)
+    assert data.dataset_hash == load_fixture().dataset_hash and len(outcomes) == run.config.rows_requested
+    for page in ("README.md", "docs/case_study.md"):
+        text = (config.ROOT / page).read_text()
+        for s in metrics.summarize(run, data.cases, outcomes):
+            assert f"{s.correct} / {s.attempted}" in text and reports.percent(s.covered_accuracy) in text
+    assert reports.markdown_report(run, data, outcomes) == (config.ROOT / "docs/benchmark/report.md").read_text()

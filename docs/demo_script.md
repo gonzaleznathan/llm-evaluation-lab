@@ -1,16 +1,15 @@
 # 90-second demo script
 
-1. **Overview (15 s).** "This compares language models on questions with known answers. The answers are calculated from source records, not written by an AI." Press **Load demo**.
-2. **Label (10 s).** "These two are simple rule-based programs, clearly marked as simulated. They let anyone try the workflow without a model."
-3. **Compare (30 s).** Read the headline aloud. "The interval matters more than the single number. It resamples cases because both systems saw the same questions." Point to covered-case accuracy and all-attempt success. "They differ because timeouts count against the second one."
-4. **Failure explorer (20 s).** Open `json-017`. "Both replies are valid JSON with the right structure, but the quantity is wrong: they missed the correction in the text. Valid format is not the same as a right answer."
-5. **Export (15 s).** Open the report. "Settings, dataset hash, results and caveats are exported together, so someone else can check them."
-
-If a real benchmark has been saved, start from it on Overview and use the offline demo only for the live part.
+1. **Overview (15 s).** "This compares language models on questions with known answers. The answers are calculated from source records, not written by an AI. This is a saved run of two real open models on my Mac." Press **Explore these results**.
+2. **Finding (25 s).** "The larger model got 59 of 72 and the smaller 52. The interval excludes zero, but the exact test gives p = 0.065, so I call it borderline and would want more cases before choosing."
+3. **Trade-off (15 s).** Scroll to the speed chart. "It also took about 3.7 times as long to reply."
+4. **Failure explorer (20 s).** Open `json-020`. "The larger model returned perfectly valid JSON, but it wrote 'Jordan Lee from Tampa' as the name. Valid format is not the same as a right answer."
+5. **Run something (15 s).** On Overview, press **Load demo**. "Anyone can try the workflow without a model. These two are rule-based programs, and the app labels them as simulated."
 
 ## Questions to be ready for
 
 - Why pair the cases instead of comparing two separate averages?
+- Why can the bootstrap interval and McNemar's test point different ways?
 - Why average repeated trials within a case first?
 - When is McNemar's test not appropriate?
 - What can 72 synthetic cases not tell you?

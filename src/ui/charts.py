@@ -46,13 +46,14 @@ def category_bars(summaries: list[ModelSummary]) -> go.Figure:
 def tradeoff(points: list[tuple[int, str, float, float]], x_title: str, x_format: str) -> go.Figure:
     """Points are (series index, model ID, x, accuracy between 0 and 1)."""
     fig = go.Figure()
+    top = max([p[2] for p in points], default=0)
     for i, model_id, x, y in points:
-        fig.add_scatter(x=[x], y=[y * 100], mode="markers+text", name=label(model_id), text=[label(model_id)],
-                        textposition="top center", textfont_color=INK, cliponaxis=False,
+        on_left = x > top / 2 if top else i % 2 == 1  # keeps labels inside the plot and off each other
+        fig.add_scatter(x=[x], y=[y * 100], mode="markers+text", name=label(model_id), text=[f"  {label(model_id)}  "],
+                        textposition="middle left" if on_left else "middle right", textfont_color=INK, cliponaxis=False,
                         marker=dict(color=SERIES[i], size=14, line=dict(color=SURFACE, width=2)),
                         hovertemplate=f"{x_title}: %{{x:{x_format}}}<br>Accuracy: %{{y:.1f}}%<extra>%{{fullData.name}}</extra>")
     _style(fig, 340, x_title, "Covered-case accuracy (%)")
-    top = max([p[2] for p in points], default=0)
     fig.update_xaxes(range=[-top * 0.25, top * 1.35] if top else [-1, 1], tickformat=x_format)
     if not top:
         fig.update_xaxes(tickvals=[0])

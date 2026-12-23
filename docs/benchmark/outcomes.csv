@@ -1,0 +1,267 @@
+run_id,case_id,model_id,trial_index,status,response,parsed_value,passed,schema_valid,evaluator_reason,latency_ms,input_tokens,output_tokens,cost_usd,provider_error,finish_reason,attempts,simulated
+run-20261223-171728-3c6416,num-001,ollama/qwen2.5:1.5b,0,wrong,2930,2930.0,False,,"Expected 2870, off by 60",97.78350032866001,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-002,ollama/qwen2.5:1.5b,0,correct,760,760.0,True,,Within tolerance,94.23083299770951,54,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-003,ollama/qwen2.5:1.5b,0,correct,225,225.0,True,,Within tolerance,96.6176250949502,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-004,ollama/qwen2.5:1.5b,0,correct,351,351.0,True,,Within tolerance,97.43495797738433,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-005,ollama/qwen2.5:1.5b,0,correct,3608,3608.0,True,,Within tolerance,97.62599971145391,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-006,ollama/qwen2.5:1.5b,0,correct,1645,1645.0,True,,Within tolerance,102.77820797637105,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-007,ollama/qwen2.5:1.5b,0,wrong,240,240.0,False,,"Expected 720, off by 480",89.32258374989033,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-008,ollama/qwen2.5:1.5b,0,correct,275,275.0,True,,Within tolerance,87.0410418137908,53,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-009,ollama/qwen2.5:1.5b,0,correct,79,79.0,True,,Within tolerance,125.29645813629031,95,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-010,ollama/qwen2.5:1.5b,0,wrong,175,175.0,False,,"Expected 190, off by 15",136.61141600459814,96,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-011,ollama/qwen2.5:1.5b,0,wrong,513,513.0,False,,"Expected 203, off by 310",140.23366710171103,95,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-012,ollama/qwen2.5:1.5b,0,correct,114,114.0,True,,Within tolerance,143.1292500346899,97,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-013,ollama/qwen2.5:1.5b,0,correct,156,156.0,True,,Within tolerance,112.2015411965549,96,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-014,ollama/qwen2.5:1.5b,0,correct,141,141.0,True,,Within tolerance,113.26287500560284,95,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-015,ollama/qwen2.5:1.5b,0,wrong,187,187.0,False,,"Expected 87, off by 100",139.23733308911324,98,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-016,ollama/qwen2.5:1.5b,0,correct,92,92.0,True,,Within tolerance,131.09974982216954,96,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-017,ollama/qwen2.5:1.5b,0,wrong,125.44,125.44,False,,"Expected 117.94, off by 7.5",150.70887515321374,75,7,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-018,ollama/qwen2.5:1.5b,0,wrong,61.38,61.38,False,,"Expected 54.86, off by 6.52",137.15212512761354,74,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-019,ollama/qwen2.5:1.5b,0,wrong,84.38,84.38,False,,"Expected 68.85, off by 15.53",135.15966711565852,74,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-020,ollama/qwen2.5:1.5b,0,wrong,189.54,189.54,False,,"Expected 174.58, off by 14.96",143.93279096111655,75,7,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-021,ollama/qwen2.5:1.5b,0,wrong,30.34,30.34,False,,"Expected 35.62, off by 5.28",165.96112493425608,90,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-022,ollama/qwen2.5:1.5b,0,wrong,80.04,80.04,False,,"Expected 57.56, off by 22.48",159.08712474629283,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-023,ollama/qwen2.5:1.5b,0,wrong,60.40,60.4,False,,"Expected 54.34, off by 6.06",160.63949977979064,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-024,ollama/qwen2.5:1.5b,0,wrong,52.45,52.45,False,,"Expected 51.0, off by 1.45",239.78550033643842,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-001,ollama/qwen2.5:1.5b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,151.02470805868506,127,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-002,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,69.21783275902271,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-003,ollama/qwen2.5:1.5b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,79.49908403679729,126,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-004,ollama/qwen2.5:1.5b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,67.06262519583106,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-005,ollama/qwen2.5:1.5b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,79.79108300060034,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-006,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,66.77812477573752,125,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-007,ollama/qwen2.5:1.5b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,78.25862523168325,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-008,ollama/qwen2.5:1.5b,0,wrong,ACCESS,"""access""",False,,Expected 'other',64.96554194018245,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-009,ollama/qwen2.5:1.5b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,81.9275421090424,128,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-010,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,68.54937504976988,123,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-011,ollama/qwen2.5:1.5b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,77.69858278334141,129,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-012,ollama/qwen2.5:1.5b,0,wrong,ACCESS,"""access""",False,,Expected 'other',65.87341707199812,127,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-013,ollama/qwen2.5:1.5b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,77.44129095226526,123,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-014,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,65.91058429330587,125,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-015,ollama/qwen2.5:1.5b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,77.97020906582475,125,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-016,ollama/qwen2.5:1.5b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,65.50337513908744,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-017,ollama/qwen2.5:1.5b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,79.31045815348625,129,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-018,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,68.66187509149313,129,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-019,ollama/qwen2.5:1.5b,0,wrong,ACCESS,"""access""",False,,Expected 'billing',72.80241698026657,131,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-020,ollama/qwen2.5:1.5b,0,wrong,BILLING,"""billing""",False,,Expected 'other',81.63570798933506,128,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-021,ollama/qwen2.5:1.5b,0,wrong,ACCESS,"""access""",False,,Expected 'billing',65.96945784986019,128,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-022,ollama/qwen2.5:1.5b,0,wrong,ACCESS,"""access""",False,,Expected 'other',66.18758384138346,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-023,ollama/qwen2.5:1.5b,0,wrong,SHIPPING,"""shipping""",False,,Expected 'other',78.10279168188572,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-024,ollama/qwen2.5:1.5b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,65.25854207575321,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-001,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Quinn Harper"",
+  ""item"": ""kettles"",
+  ""quantity"": 16,
+  ""city"": ""Chicago""
+}","{""customer"": ""Quinn Harper"", ""item"": ""kettles"", ""quantity"": 16, ""city"": ""Chicago""}",True,True,Valid structure and all compared fields match,490.4173342511058,103,36,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-002,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""kettles"",
+  ""quantity"": 11,
+  ""city"": ""Denver""
+}","{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 11, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,427.5124161504209,103,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-003,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Morgan Diaz"",
+  ""item"": ""monitors"",
+  ""quantity"": 46,
+  ""city"": ""Seattle""
+}","{""customer"": ""Morgan Diaz"", ""item"": ""monitors"", ""quantity"": 46, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,425.4956250078976,101,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-004,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Riley Chen"",
+  ""item"": ""kettles"",
+  ""quantity"": 42,
+  ""city"": ""Denver""
+}","{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 42, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,447.2576668485999,103,36,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-005,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Morgan Diaz"",
+  ""item"": ""kettles"",
+  ""quantity"": 18,
+  ""city"": ""Chicago""
+}","{""customer"": ""Morgan Diaz"", ""item"": ""kettles"", ""quantity"": 18, ""city"": ""Chicago""}",True,True,Valid structure and all compared fields match,435.86604157462716,103,36,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-006,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""lamps"",
+  ""quantity"": 21,
+  ""city"": ""Seattle""
+}","{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 21, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,413.69837522506714,101,34,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-007,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Riley Chen"",
+  ""item"": ""kettles"",
+  ""quantity"": 31,
+  ""city"": ""Denver""
+}","{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 31, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,436.1633751541376,103,36,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-008,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Avery Stone"",
+  ""item"": ""chairs"",
+  ""quantity"": 17,
+  ""city"": ""Austin""
+}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 17, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,423.852332867682,101,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-009,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Avery Stone"",
+  ""item"": ""chairs"",
+  ""quantity"": 55,
+  ""city"": ""Denver""
+}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 55, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,427.21958365291357,94,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-010,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""mugs"",
+  ""quantity"": 21,
+  ""city"": null
+}","{""customer"": ""Jordan Lee"", ""item"": ""mugs"", ""quantity"": 21, ""city"": null}",True,True,Valid structure and all compared fields match,404.46104062721133,92,33,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-011,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""lamps"",
+  ""quantity"": 17,
+  ""city"": ""Boston""
+}","{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 17, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,420.21650029346347,93,34,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-012,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Casey Patel"",
+  ""item"": ""backpacks"",
+  ""quantity"": 19,
+  ""city"": null
+}","{""customer"": ""Casey Patel"", ""item"": ""backpacks"", ""quantity"": 19, ""city"": null}",True,True,Valid structure and all compared fields match,424.6660000644624,93,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-013,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Avery Stone"",
+  ""item"": ""lamps"",
+  ""quantity"": 46,
+  ""city"": ""Seattle""
+}","{""customer"": ""Avery Stone"", ""item"": ""lamps"", ""quantity"": 46, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,425.4257921129465,94,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-014,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Avery Stone"",
+  ""item"": ""notebooks"",
+  ""quantity"": 41,
+  ""city"": null
+}","{""customer"": ""Avery Stone"", ""item"": ""notebooks"", ""quantity"": 41, ""city"": null}",True,True,Valid structure and all compared fields match,432.09912488237023,92,34,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-015,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Morgan Diaz"",
+  ""item"": ""notebooks"",
+  ""quantity"": 29,
+  ""city"": ""Denver""
+}","{""customer"": ""Morgan Diaz"", ""item"": ""notebooks"", ""quantity"": 29, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,427.1796252578497,94,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-016,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Riley Chen"",
+  ""item"": ""notebooks"",
+  ""quantity"": 51,
+  ""city"": null
+}","{""customer"": ""Riley Chen"", ""item"": ""notebooks"", ""quantity"": 51, ""city"": null}",True,True,Valid structure and all compared fields match,417.4421667121351,92,34,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-017,ollama/qwen2.5:1.5b,0,correct,"```json
+{
+  ""customer"": ""Riley Chen"",
+  ""item"": ""lamps"",
+  ""quantity"": 23,
+  ""city"": ""Boston""
+}
+```","{""customer"": ""Riley Chen"", ""item"": ""lamps"", ""quantity"": 23, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,470.4350000247359,103,39,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-018,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Quinn Harper"",
+  ""item"": ""lamps"",
+  ""quantity"": 41,
+  ""city"": ""Austin""
+}","{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 41, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,427.15154215693474,103,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-019,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Morgan Diaz"",
+  ""item"": ""lamps"",
+  ""quantity"": 40,
+  ""city"": ""Boston""
+}","{""customer"": ""Morgan Diaz"", ""item"": ""lamps"", ""quantity"": 40, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,430.7645410299301,103,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-020,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""lamps"",
+  ""quantity"": 2,
+  ""city"": ""Tampa""
+}","{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 2, ""city"": ""Tampa""}",True,True,Valid structure and all compared fields match,411.4451250061393,100,34,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-021,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Jordan Lee"",
+  ""item"": ""kettles"",
+  ""quantity"": 29,
+  ""city"": ""Austin""
+}","{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 29, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,452.75991689413786,111,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-022,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Avery Stone"",
+  ""item"": ""chairs"",
+  ""quantity"": 7,
+  ""city"": ""Tampa""
+}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 7, ""city"": ""Tampa""}",True,True,Valid structure and all compared fields match,425.2398330718279,111,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-023,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Quinn Harper"",
+  ""item"": ""lamps"",
+  ""quantity"": 45,
+  ""city"": ""Seattle""
+}","{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 45, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,441.8217916972935,111,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-024,ollama/qwen2.5:1.5b,0,correct,"{
+  ""customer"": ""Morgan Diaz"",
+  ""item"": ""cables"",
+  ""quantity"": 12,
+  ""city"": ""Denver""
+}","{""customer"": ""Morgan Diaz"", ""item"": ""cables"", ""quantity"": 12, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,426.0289156809449,111,35,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-001,ollama/qwen2.5:7b,0,correct,2870,2870.0,True,,Within tolerance,327.3083749227226,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-002,ollama/qwen2.5:7b,0,correct,760,760.0,True,,Within tolerance,287.28858288377523,54,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-003,ollama/qwen2.5:7b,0,correct,225,225.0,True,,Within tolerance,285.78299982473254,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-004,ollama/qwen2.5:7b,0,correct,351,351.0,True,,Within tolerance,286.7402504198253,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-005,ollama/qwen2.5:7b,0,wrong,3648,3648.0,False,,"Expected 3608, off by 40",325.7273747585714,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-006,ollama/qwen2.5:7b,0,correct,1645,1645.0,True,,Within tolerance,327.1321249194443,54,5,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-007,ollama/qwen2.5:7b,0,correct,720,720.0,True,,Within tolerance,289.2437921836972,55,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-008,ollama/qwen2.5:7b,0,correct,275,275.0,True,,Within tolerance,288.78333279863,53,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-009,ollama/qwen2.5:7b,0,correct,79,79.0,True,,Within tolerance,511.8436668999493,95,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-010,ollama/qwen2.5:7b,0,correct,190,190.0,True,,Within tolerance,550.1558748073876,96,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-011,ollama/qwen2.5:7b,0,correct,203,203.0,True,,Within tolerance,548.4312083572149,95,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-012,ollama/qwen2.5:7b,0,correct,114,114.0,True,,Within tolerance,546.51716677472,97,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-013,ollama/qwen2.5:7b,0,correct,156,156.0,True,,Within tolerance,416.9713328592479,96,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-014,ollama/qwen2.5:7b,0,correct,141,141.0,True,,Within tolerance,410.3630417957902,95,4,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-015,ollama/qwen2.5:7b,0,correct,87,87.0,True,,Within tolerance,507.14729167521,98,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-016,ollama/qwen2.5:7b,0,correct,92,92.0,True,,Within tolerance,507.2543751448393,96,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-017,ollama/qwen2.5:7b,0,wrong,112.56,112.56,False,,"Expected 117.94, off by 5.38",525.0308341346681,75,7,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-018,ollama/qwen2.5:7b,0,wrong,55.62,55.62,False,,"Expected 54.86, off by 0.76",484.1356249526143,74,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-019,ollama/qwen2.5:7b,0,correct,68.85,68.85,True,,Within tolerance,486.2317908555269,74,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-020,ollama/qwen2.5:7b,0,wrong,168.30,168.3,False,,"Expected 174.58, off by 6.28",522.8262497112155,75,7,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-021,ollama/qwen2.5:7b,0,wrong,35.13,35.13,False,,"Expected 35.62, off by 0.49",625.8627497591078,90,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-022,ollama/qwen2.5:7b,0,wrong,52.47,52.47,False,,"Expected 57.56, off by 5.09",623.2860842719674,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-023,ollama/qwen2.5:7b,0,wrong,50.23,50.23,False,,"Expected 54.34, off by 4.11",628.1827911734581,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,num-024,ollama/qwen2.5:7b,0,wrong,46.43,46.43,False,,"Expected 51.0, off by 4.57",484.41625013947487,92,6,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-001,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,630.4528331384063,127,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-002,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,210.35558311268687,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-003,ollama/qwen2.5:7b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,252.69800005480647,126,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-004,ollama/qwen2.5:7b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,212.34070789068937,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-005,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,251.04462495073676,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-006,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,214.0686670318246,125,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-007,ollama/qwen2.5:7b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,252.43808375671506,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-008,ollama/qwen2.5:7b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,211.39179076999426,124,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-009,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,255.1349583081901,128,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-010,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,209.89762479439378,123,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-011,ollama/qwen2.5:7b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,255.90416695922613,129,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-012,ollama/qwen2.5:7b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,212.63475017622113,127,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-013,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,249.23641700297594,123,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-014,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,210.96208272501826,125,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-015,ollama/qwen2.5:7b,0,correct,SHIPPING,"""shipping""",True,,Matches after configured normalization,251.51158310472965,125,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-016,ollama/qwen2.5:7b,0,correct,OTHER,"""other""",True,,Matches after configured normalization,211.66899986565113,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-017,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,254.95500024408102,129,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-018,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,213.60491681843996,129,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-019,ollama/qwen2.5:7b,0,correct,BILLING,"""billing""",True,,Matches after configured normalization,257.07095908001065,131,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-020,ollama/qwen2.5:7b,0,wrong,BILLING,"""billing""",False,,Expected 'other',253.4044999629259,128,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-021,ollama/qwen2.5:7b,0,wrong,ACCESS,"""access""",False,,Expected 'billing',215.0457501411438,128,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-022,ollama/qwen2.5:7b,0,wrong,ACCESS,"""access""",False,,Expected 'other',212.5928751192987,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-023,ollama/qwen2.5:7b,0,wrong,SHIPPING,"""shipping""",False,,Expected 'other',249.04095893725753,124,3,0.0,,stop,1,False
+run-20261223-171728-3c6416,cls-024,ollama/qwen2.5:7b,0,correct,ACCESS,"""access""",True,,Matches after configured normalization,209.1227499768138,126,2,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-001,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Quinn Harper"", ""item"": ""kettles"", ""quantity"": 16, ""city"": ""Chicago""}","{""customer"": ""Quinn Harper"", ""item"": ""kettles"", ""quantity"": 16, ""city"": ""Chicago""}",True,True,Valid structure and all compared fields match,1573.251583147794,103,30,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-002,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 11, ""city"": ""Denver""}","{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 11, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1273.6007501371205,103,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-003,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Morgan Diaz"", ""item"": ""monitors"", ""quantity"": 46, ""city"": ""Seattle""}","{""customer"": ""Morgan Diaz"", ""item"": ""monitors"", ""quantity"": 46, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,1274.519084021449,101,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-004,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 42, ""city"": ""Denver""}","{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 42, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1314.8491671308875,103,30,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-005,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Morgan Diaz"", ""item"": ""kettles"", ""quantity"": 18, ""city"": ""Chicago""}","{""customer"": ""Morgan Diaz"", ""item"": ""kettles"", ""quantity"": 18, ""city"": ""Chicago""}",True,True,Valid structure and all compared fields match,1315.12491684407,103,30,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-006,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 21, ""city"": ""Seattle""}","{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 21, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,1235.404709354043,101,28,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-007,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 31, ""city"": ""Denver""}","{""customer"": ""Riley Chen"", ""item"": ""kettles"", ""quantity"": 31, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1316.5490003302693,103,30,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-008,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 17, ""city"": ""Austin""}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 17, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,1265.9455840475857,101,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-009,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 55, ""city"": ""Denver""}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 55, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1279.8796673305333,94,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-010,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Jordan Lee"", ""item"": ""mugs"", ""quantity"": 21, ""city"": null}","{""customer"": ""Jordan Lee"", ""item"": ""mugs"", ""quantity"": 21, ""city"": null}",True,True,Valid structure and all compared fields match,1199.0815419703722,92,27,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-011,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 17, ""city"": ""Boston""}","{""customer"": ""Jordan Lee"", ""item"": ""lamps"", ""quantity"": 17, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,1242.1016246080399,93,28,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-012,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Casey Patel"", ""item"": ""backpacks"", ""quantity"": 19, ""city"": null}","{""customer"": ""Casey Patel"", ""item"": ""backpacks"", ""quantity"": 19, ""city"": null}",True,True,Valid structure and all compared fields match,1277.0136669278145,93,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-013,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Avery Stone"", ""item"": ""lamps"", ""quantity"": 46, ""city"": ""Seattle""}","{""customer"": ""Avery Stone"", ""item"": ""lamps"", ""quantity"": 46, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,1279.5575405471027,94,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-014,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Avery Stone"", ""item"": ""notebooks"", ""quantity"": 41, ""city"": null}","{""customer"": ""Avery Stone"", ""item"": ""notebooks"", ""quantity"": 41, ""city"": null}",True,True,Valid structure and all compared fields match,1235.4667922481894,92,28,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-015,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Morgan Diaz"", ""item"": ""notebooks"", ""quantity"": 29, ""city"": ""Denver""}","{""customer"": ""Morgan Diaz"", ""item"": ""notebooks"", ""quantity"": 29, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1275.2589578740299,94,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-016,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Riley Chen"", ""item"": ""notebooks"", ""quantity"": 51, ""city"": null}","{""customer"": ""Riley Chen"", ""item"": ""notebooks"", ""quantity"": 51, ""city"": null}",True,True,Valid structure and all compared fields match,1237.3227500356734,92,28,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-017,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Riley Chen"", ""item"": ""lamps"", ""quantity"": 23, ""city"": ""Boston""}","{""customer"": ""Riley Chen"", ""item"": ""lamps"", ""quantity"": 23, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,1271.6305828653276,103,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-018,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 41, ""city"": ""Austin""}","{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 41, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,1288.1172080524266,103,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-019,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Morgan Diaz"", ""item"": ""lamps"", ""quantity"": 40, ""city"": ""Boston""}","{""customer"": ""Morgan Diaz"", ""item"": ""lamps"", ""quantity"": 40, ""city"": ""Boston""}",True,True,Valid structure and all compared fields match,1274.4334996677935,103,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-020,ollama/qwen2.5:7b,0,wrong,"{""customer"": ""Jordan Lee from Tampa"", ""item"": ""lamps"", ""quantity"": 2, ""city"": ""Tampa""}","{""customer"": ""Jordan Lee from Tampa"", ""item"": ""lamps"", ""quantity"": 2, ""city"": ""Tampa""}",False,True,"Valid structure, wrong value in: customer",1312.4962500296533,100,30,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-021,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 29, ""city"": ""Austin""}","{""customer"": ""Jordan Lee"", ""item"": ""kettles"", ""quantity"": 29, ""city"": ""Austin""}",True,True,Valid structure and all compared fields match,1411.2047087401152,111,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-022,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 7, ""city"": ""Tampa""}","{""customer"": ""Avery Stone"", ""item"": ""chairs"", ""quantity"": 7, ""city"": ""Tampa""}",True,True,Valid structure and all compared fields match,1283.867958933115,111,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-023,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 45, ""city"": ""Seattle""}","{""customer"": ""Quinn Harper"", ""item"": ""lamps"", ""quantity"": 45, ""city"": ""Seattle""}",True,True,Valid structure and all compared fields match,1270.2885000035167,111,29,0.0,,stop,1,False
+run-20261223-171728-3c6416,json-024,ollama/qwen2.5:7b,0,correct,"{""customer"": ""Morgan Diaz"", ""item"": ""cables"", ""quantity"": 12, ""city"": ""Denver""}","{""customer"": ""Morgan Diaz"", ""item"": ""cables"", ""quantity"": 12, ""city"": ""Denver""}",True,True,Valid structure and all compared fields match,1273.1082080863416,111,29,0.0,,stop,1,False

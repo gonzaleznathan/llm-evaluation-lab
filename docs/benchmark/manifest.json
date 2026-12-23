@@ -1,0 +1,253 @@
+{
+  "run_id": "run-20261223-171728-3c6416",
+  "config": {
+    "model_ids": [
+      "ollama/qwen2.5:1.5b",
+      "ollama/qwen2.5:7b"
+    ],
+    "dataset_name": "Curated synthetic suite",
+    "dataset_hash": "818e776125b27a0b206edf2c0fe161c34ad4763efc9b50b8fdbfd05d75460bea",
+    "case_ids": [
+      "num-001",
+      "num-002",
+      "num-003",
+      "num-004",
+      "num-005",
+      "num-006",
+      "num-007",
+      "num-008",
+      "num-009",
+      "num-010",
+      "num-011",
+      "num-012",
+      "num-013",
+      "num-014",
+      "num-015",
+      "num-016",
+      "num-017",
+      "num-018",
+      "num-019",
+      "num-020",
+      "num-021",
+      "num-022",
+      "num-023",
+      "num-024",
+      "cls-001",
+      "cls-002",
+      "cls-003",
+      "cls-004",
+      "cls-005",
+      "cls-006",
+      "cls-007",
+      "cls-008",
+      "cls-009",
+      "cls-010",
+      "cls-011",
+      "cls-012",
+      "cls-013",
+      "cls-014",
+      "cls-015",
+      "cls-016",
+      "cls-017",
+      "cls-018",
+      "cls-019",
+      "cls-020",
+      "cls-021",
+      "cls-022",
+      "cls-023",
+      "cls-024",
+      "json-001",
+      "json-002",
+      "json-003",
+      "json-004",
+      "json-005",
+      "json-006",
+      "json-007",
+      "json-008",
+      "json-009",
+      "json-010",
+      "json-011",
+      "json-012",
+      "json-013",
+      "json-014",
+      "json-015",
+      "json-016",
+      "json-017",
+      "json-018",
+      "json-019",
+      "json-020",
+      "json-021",
+      "json-022",
+      "json-023",
+      "json-024"
+    ],
+    "trials": 1,
+    "temperature": 0.0,
+    "seed": 42,
+    "max_output_tokens": 256,
+    "timeout_s": 60.0,
+    "max_retries": 1,
+    "budget": {
+      "max_requests": 500,
+      "max_tokens": 500000,
+      "max_cost_usd": null
+    },
+    "prices": {
+      "ollama/qwen2.5:1.5b": {
+        "input_per_million": 0.0,
+        "output_per_million": 0.0,
+        "source": "Runs locally: no API fee; electricity and hardware not included",
+        "as_of": "2026-12-23"
+      },
+      "ollama/qwen2.5:7b": {
+        "input_per_million": 0.0,
+        "output_per_million": 0.0,
+        "source": "Runs locally: no API fee; electricity and hardware not included",
+        "as_of": "2026-12-23"
+      }
+    },
+    "evaluator_version": "1.0.0"
+  },
+  "status": "completed",
+  "started_at": "2026-12-23T17:17:28+00:00",
+  "completed_at": "2026-12-23T17:18:35+00:00",
+  "environment": {
+    "system": "Darwin 25.6.0",
+    "python": "3.12.15",
+    "chip": "Apple M1 Pro",
+    "memory_bytes": "17179869184"
+  },
+  "model_details": {
+    "ollama/qwen2.5:1.5b": {
+      "provider": "ollama",
+      "kind": "real local model",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "parameter_size": "1.5B",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.33.3",
+      "context_tokens": 8192
+    },
+    "ollama/qwen2.5:7b": {
+      "provider": "ollama",
+      "kind": "real local model",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "parameter_size": "7.6B",
+      "quantization": "Q4_K_M",
+      "ollama_version": "0.33.3",
+      "context_tokens": 8192
+    }
+  },
+  "note": null,
+  "mode": "live",
+  "rows_requested": 144,
+  "rows_completed": 144,
+  "status_counts": {
+    "ollama/qwen2.5:1.5b": {
+      "correct": 52,
+      "wrong": 20
+    },
+    "ollama/qwen2.5:7b": {
+      "correct": 59,
+      "wrong": 13
+    }
+  },
+  "category_counts": {
+    "classification": 24,
+    "json_extraction": 24,
+    "numeric_qa": 24
+  },
+  "analysis": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 12345
+  },
+  "summary": [
+    {
+      "model_id": "ollama/qwen2.5:1.5b",
+      "requested": 72,
+      "attempted": 72,
+      "scored": 72,
+      "correct": 52,
+      "status_counts": {
+        "correct": 52,
+        "wrong": 20,
+        "invalid": 0,
+        "timeout": 0,
+        "provider_error": 0,
+        "evaluator_error": 0
+      },
+      "covered_accuracy": 0.7222222222222222,
+      "all_attempt_success": 0.7222222222222222,
+      "coverage": 1.0,
+      "json_replies": 24,
+      "json_valid": 24,
+      "latency_p50_ms": 135.88554156012833,
+      "latency_p95_ms": 444.2679355153814,
+      "cost_usd": 0.0,
+      "known_cost_usd": 0.0,
+      "unknown_cost_count": 0,
+      "category_accuracy": {
+        "classification": 0.7083333333333334,
+        "json_extraction": 1.0,
+        "numeric_qa": 0.4583333333333333
+      },
+      "category_scored": {
+        "classification": 24,
+        "json_extraction": 24,
+        "numeric_qa": 24
+      },
+      "simulated": false
+    },
+    {
+      "model_id": "ollama/qwen2.5:7b",
+      "requested": 72,
+      "attempted": 72,
+      "scored": 72,
+      "correct": 59,
+      "status_counts": {
+        "correct": 59,
+        "wrong": 13,
+        "invalid": 0,
+        "timeout": 0,
+        "provider_error": 0,
+        "evaluator_error": 0
+      },
+      "covered_accuracy": 0.8194444444444444,
+      "all_attempt_success": 0.8194444444444444,
+      "coverage": 1.0,
+      "json_replies": 24,
+      "json_valid": 24,
+      "latency_p50_ms": 496.68954126536846,
+      "latency_p95_ms": 1314.9732545018196,
+      "cost_usd": 0.0,
+      "known_cost_usd": 0.0,
+      "unknown_cost_count": 0,
+      "category_accuracy": {
+        "classification": 0.8333333333333334,
+        "json_extraction": 0.9583333333333334,
+        "numeric_qa": 0.6666666666666666
+      },
+      "category_scored": {
+        "classification": 24,
+        "json_extraction": 24,
+        "numeric_qa": 24
+      },
+      "simulated": false
+    }
+  ],
+  "comparisons": [
+    {
+      "model_a": "ollama/qwen2.5:1.5b",
+      "model_b": "ollama/qwen2.5:7b",
+      "pairs": 72,
+      "excluded": 0,
+      "difference": 0.09722222222222222,
+      "ci_low": 0.013888888888888888,
+      "ci_high": 0.18090277777777589,
+      "only_a_correct": 2,
+      "only_b_correct": 9,
+      "mcnemar_p": 0.0654296875,
+      "note": null,
+      "mcnemar_note": null
+    }
+  ]
+}

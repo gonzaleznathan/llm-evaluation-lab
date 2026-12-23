@@ -162,5 +162,8 @@ def headline(run: Run, outcomes: list[Outcome]) -> str:
         return (f"No clear accuracy difference: {result.model_b} minus {result.model_a} was {result.difference * 100:+.1f} "
                 f"points (95% interval {result.ci_low * 100:+.1f} to {result.ci_high * 100:+.1f}) "
                 f"on {result.pairs} shared cases.")
-    return (f"{better} was {gap:.1f} percentage points more accurate than {worse} on {result.pairs} shared cases "
+    text = (f"{better} was {gap:.1f} percentage points more accurate than {worse} on {result.pairs} shared cases "
             f"(95% interval {low:.1f} to {high:.1f}).")
+    if result.mcnemar_p is not None and result.mcnemar_p >= 0.05:
+        text += f" The evidence is borderline: an exact test gives p = {result.mcnemar_p:.2g}."
+    return text
